@@ -14,8 +14,9 @@ GitHub Pages serves `docs/` at https://ripplebitgames.com. There is no build ste
 ## Layout
 
 - `docs/index.html`: studio home.
+- `docs/<lang>/index.html`: the studio home in the 12 other languages (`de`, `zh_CN`, ...), the same folder names as under `DoodleWizards/`.
 - `docs/DoodleWizards/index.html`: game page.
-- `docs/404.html`: lowercase redirect and not-found page.
+- `docs/404.html`: lowercase redirect and not-found page. One file for every language: its script picks the text from the path, then from the browser's language.
 - `docs/assets/`: `site.css` and images.
 - `docs/CNAME` and `docs/.nojekyll`. Don't delete these.
 

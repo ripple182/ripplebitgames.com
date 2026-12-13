@@ -9,18 +9,25 @@
     // GitHub Pages paths are case-sensitive and Windows can't hold both
     // DoodleWizards/ and doodlewizards/, so fix the case here instead.
     // Also fix the case of the press and language folders (zh_cn -> zh_CN),
+    // the same for a translated home page (/zh_cn/ -> /zh_CN/),
     // and only redirect when something changed, so a missing page can't loop.
     (function () {
       var p = location.pathname;
-      if (!/^\/doodlewizards(\/|$)/i.test(p)) return;
       var dirs = { "press": "press", "zh_cn": "zh_CN", "zh-cn": "zh_CN", "zh-hans": "zh_CN",
         "zh_tw": "zh_TW", "zh-tw": "zh_TW", "zh-hant": "zh_TW", "pt_br": "pt_BR", "pt-br": "pt_BR",
         "ru": "ru", "es": "es", "de": "de", "fr": "fr", "tr": "tr", "pl": "pl", "ko": "ko", "ja": "ja", "it": "it" };
       var parts = p.split("/");
-      parts[1] = "DoodleWizards";
-      for (var i = 2; i < parts.length && i < 4; i++) {
-        var k = parts[i].toLowerCase();
-        if (dirs.hasOwnProperty(k)) parts[i] = dirs[k];
+      var first = (parts[1] || "").toLowerCase();
+      if (first === "doodlewizards") {
+        parts[1] = "DoodleWizards";
+        for (var i = 2; i < parts.length && i < 4; i++) {
+          var k = parts[i].toLowerCase();
+          if (dirs.hasOwnProperty(k)) parts[i] = dirs[k];
+        }
+      } else if (first !== "press" && dirs.hasOwnProperty(first)) {
+        parts[1] = dirs[first];
+      } else {
+        return;
       }
       var fixed = parts.join("/");
       if (fixed !== p) location.replace(fixed + location.search + location.hash);
@@ -32,15 +39,132 @@
 </head>
 <body>
   <main>
-    <h1>This page got erased.</h1>
-    <p>Nothing is drawn here yet.</p>
-    <a class="card" href="/DoodleWizards/">
+    <h1 id="e-h1">This page got erased.</h1>
+    <p id="e-p">Nothing is drawn here yet.</p>
+    <a class="card" id="e-link" href="/DoodleWizards/">
       <img src="/assets/avatar.jpg" width="96" height="96" alt="">
       <span>
         <strong>Doodle Wizards</strong>
-        Go to the game page.
+        <span id="e-card">Go to the game page.</span>
       </span>
     </a>
   </main>
+  <script>
+    // One 404 page serves every language: pick the language from the path
+    // (/DoodleWizards/de/..., /de/...), then from the browser, else English.
+    (function () {
+      var T = {
+       "en": {
+        "lang": "en",
+        "title": "Page not found",
+        "h1": "This page got erased.",
+        "p": "Nothing is drawn here yet.",
+        "card": "Go to the game page."
+       },
+       "zh_CN": {
+        "lang": "zh-Hans",
+        "title": "页面未找到",
+        "h1": "这一页被擦掉了。",
+        "p": "这里还什么都没画。",
+        "card": "前往游戏页面。"
+       },
+       "ru": {
+        "lang": "ru",
+        "title": "Страница не найдена",
+        "h1": "Эту страницу стёрли.",
+        "p": "Здесь пока ничего не нарисовано.",
+        "card": "Перейти на страницу игры."
+       },
+       "es": {
+        "lang": "es",
+        "title": "Página no encontrada",
+        "h1": "Esta página se ha borrado.",
+        "p": "Aquí todavía no hay nada dibujado.",
+        "card": "Ir a la página del juego."
+       },
+       "pt_BR": {
+        "lang": "pt-BR",
+        "title": "Página não encontrada",
+        "h1": "Esta página foi apagada.",
+        "p": "Ainda não há nada desenhado aqui.",
+        "card": "Ir para a página do jogo."
+       },
+       "de": {
+        "lang": "de",
+        "title": "Seite nicht gefunden",
+        "h1": "Diese Seite wurde ausradiert.",
+        "p": "Hier ist noch nichts gezeichnet.",
+        "card": "Zur Spielseite."
+       },
+       "fr": {
+        "lang": "fr",
+        "title": "Page introuvable",
+        "h1": "Cette page a été gommée.",
+        "p": "Rien n'est encore dessiné ici.",
+        "card": "Aller à la page du jeu."
+       },
+       "tr": {
+        "lang": "tr",
+        "title": "Sayfa bulunamadı",
+        "h1": "Bu sayfa silindi.",
+        "p": "Burada henüz bir şey çizilmedi.",
+        "card": "Oyun sayfasına git."
+       },
+       "pl": {
+        "lang": "pl",
+        "title": "Nie znaleziono strony",
+        "h1": "Ta strona została wymazana.",
+        "p": "Nic tu jeszcze nie narysowano.",
+        "card": "Przejdź do strony gry."
+       },
+       "ko": {
+        "lang": "ko",
+        "title": "페이지를 찾을 수 없습니다",
+        "h1": "이 페이지는 지워졌습니다.",
+        "p": "아직 아무것도 그려지지 않았습니다.",
+        "card": "게임 페이지로 이동."
+       },
+       "ja": {
+        "lang": "ja",
+        "title": "ページが見つかりません",
+        "h1": "このページは消しゴムで消されました。",
+        "p": "ここにはまだ何も描かれていません。",
+        "card": "ゲームのページへ。"
+       },
+       "zh_TW": {
+        "lang": "zh-Hant",
+        "title": "找不到頁面",
+        "h1": "這一頁被擦掉了。",
+        "p": "這裡還什麼都沒畫。",
+        "card": "前往遊戲頁面。"
+       },
+       "it": {
+        "lang": "it",
+        "title": "Pagina non trovata",
+        "h1": "Questa pagina è stata cancellata.",
+        "p": "Qui non c'è ancora nessun disegno.",
+        "card": "Vai alla pagina del gioco."
+       }
+      };
+      var pick = null;
+      var parts = location.pathname.split("/");
+      for (var i = 1; i < parts.length && !pick; i++) if (parts[i] !== "en" && T.hasOwnProperty(parts[i])) pick = parts[i];
+      var prefs = navigator.languages || [navigator.language || "en"];
+      for (var j = 0; j < prefs.length && !pick; j++) {
+        var l = prefs[j].toLowerCase();
+        if (/^zh\b/.test(l)) pick = /tw|hk|mo|hant/.test(l) ? "zh_TW" : "zh_CN";
+        else if (/^pt\b/.test(l)) pick = "pt_BR";
+        else if (T.hasOwnProperty(l.split("-")[0])) pick = l.split("-")[0];
+      }
+      if (!pick || pick === "en") return;
+      var s = T[pick];
+      document.documentElement.lang = s.lang;
+      document.title = s.title;
+      document.getElementById("e-h1").textContent = s.h1;
+      document.getElementById("e-p").textContent = s.p;
+      document.getElementById("e-card").textContent = s.card;
+      document.getElementById("e-link").href = "/DoodleWizards/" + pick + "/";
+    })();
+  </script>
 </body>
 </html>
