@@ -48,3 +48,10 @@ Discord and the Steam wishlist button get added later, when they exist.
 ## Rules
 
 - Don't commit or push unless the user asks.
+
+## Translation
+
+Translated text goes through `lingo` (its MCP server, in `.mcp.json`, or `lingo <command> --json`). Never write a translation by hand or ask a model for one directly.
+A paid provider stops at a quote. Only the owner approves it: an agent never runs `lingo approve`. Never call a tool that runs a model unasked.
+This repo has no `lingo.toml` yet. Until one exists, say so and stop rather than improvise.
+The translated text here is the 13-language pages: `docs/<lang>/` and `docs/DoodleWizards/<lang>/`.
