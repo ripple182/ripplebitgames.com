@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "lingo": {
-      "command": "lingo",
-      "args": ["mcp"]
+      "command": "cmd",
+      "args": ["/c", "lingo", "mcp"]
     }
   }
 }
