@@ -48,3 +48,9 @@ Discord and the Steam wishlist button get added later, when they exist.
 ## Rules
 
 - Don't commit or push unless the user asks.
+
+## Translation
+
+Translated text goes through `lingo` (its MCP server, in `.mcp.json`, or `lingo <command> --json`), following the shared `/lingo:translate` skill: its order, money rules and exit codes apply here. Never write a translation by hand or ask a model for one directly.
+This repo has no `lingo.toml` yet. Until one exists, say so and stop rather than improvise; moving a project onto lingo is lingo's `docs/adopting.md`.
+The translated text here is HTML, which lingo does not read: adopting lingo needs an extract step first (lingo reads only `.po` and plain-text folders). It lives in `docs/<lang>/`, `docs/DoodleWizards/<lang>/`, `docs/DoodleWizards/press/<lang>/` (12 languages each, plus English at the folder's root) and `docs/404.html` (every language in one file).
