@@ -33,7 +33,7 @@ GitHub Pages serves `docs/` at https://ripplebitgames.com. There is no build ste
 ## Social links on the game page
 
 TikTok @doodlewizards, YouTube @DoodleWizards, Instagram doodlewizards, X @DoodleWizards1, Bluesky doodlewizards.bsky.social, r/DoodleWizards.
-The Steam wishlist button links to app 5816900 with `utm_source=website`. Discord gets added later, if it exists.
+The Steam wishlist button links to app 5816900 with `utm_source=website` and `utm_content=game-page` or `press-kit`. Discord gets added later, if it exists.
 
 ## Before pushing
 
