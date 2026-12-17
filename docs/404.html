@@ -8,12 +8,12 @@
   <script>
     // GitHub Pages paths are case-sensitive and Windows can't hold both
     // DoodleWizards/ and doodlewizards/, so fix the case here instead.
-    // Also fix the case of the press and language folders (zh_cn -> zh_CN),
+    // Also fix the case of the press, privacy and language folders (zh_cn -> zh_CN),
     // the same for a translated home page (/zh_cn/ -> /zh_CN/),
     // and only redirect when something changed, so a missing page can't loop.
     (function () {
       var p = location.pathname;
-      var dirs = { "press": "press", "zh_cn": "zh_CN", "zh-cn": "zh_CN", "zh-hans": "zh_CN",
+      var dirs = { "press": "press", "privacy": "privacy", "zh_cn": "zh_CN", "zh-cn": "zh_CN", "zh-hans": "zh_CN",
         "zh_tw": "zh_TW", "zh-tw": "zh_TW", "zh-hant": "zh_TW", "pt_br": "pt_BR", "pt-br": "pt_BR",
         "ru": "ru", "es": "es", "de": "de", "fr": "fr", "tr": "tr", "pl": "pl", "ko": "ko", "ja": "ja", "it": "it" };
       var parts = p.split("/");
@@ -24,7 +24,7 @@
           var k = parts[i].toLowerCase();
           if (dirs.hasOwnProperty(k)) parts[i] = dirs[k];
         }
-      } else if (first !== "press" && dirs.hasOwnProperty(first)) {
+      } else if (first !== "press" && first !== "privacy" && dirs.hasOwnProperty(first)) {
         parts[1] = dirs[first];
       } else {
         return;
