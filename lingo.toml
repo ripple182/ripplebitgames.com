@@ -1,0 +1,50 @@
+# The website's translations through lingo (ripple182/lingo; its README is the manual).
+# CLAUDE.md "Translation" has the steps. Every path is from the repository root.
+
+[project]
+name = "ripplebitgames-site"
+title = "RippleBitGames website"
+about = "the website of RippleBitGames, a one-person indie game studio, and of its game Doodle Wizards, a 3D survivors-like where living drawing tools (a pencil, a pen, a crayon...) fight doodled monsters on a notebook page and the player casts spells by drawing shapes. The pages are the studio home, the game page, the press kit and a 404 page"
+source_language = "en"
+# The order of the language menu on every page (tools/i18n/pages.py LANGS).
+languages = ["zh_CN", "ru", "es", "pt_BR", "de", "fr", "tr", "pl", "ko", "ja", "zh_TW", "it"]
+# The game's glossary, so wizard, spell, boss and stage names match the game.
+glossary = "C:/Users/rippl/workspace/DoodleWizardsGodot/tools/translate/glossary.json"
+style = "A solo developer's website for players, press and video creators: plain, warm, short sentences, no advertising language. Strings are HTML: keep every tag (<a>, <a1>, <a2>, <wbr>, <code>, <strong>) as it is, around the same words, and never add one. Keep {size}, {w} and {h} as they are. Leave RippleBitGames, Ripple, Steam, Steam Deck, iPhone, Android, Windows, Godot, App Store and Google Play in Latin letters. The game's name follows the glossary: in Chinese the local name; where the English is only the game's name (a title, a heading, the fact sheet), Chinese writes the local name then the English, e.g. 涂鸦法师 Doodle Wizards. A \"survivors-like\" is the genre of Vampire Survivors: in Simplified Chinese 类幸存者游戏, never 生存游戏 (that is a survival game, another genre). In Chinese and Japanese, use full-width punctuation."
+
+# tools/i18n/extract.py writes the template from the English pages; tools/i18n/build.py
+# writes the translated pages from these files. lingo never touches the HTML.
+[[sources]]
+kind = "po"
+template = "translations/messages.pot"
+files = "translations/{code}.po"
+
+[providers]
+translator = "claude_cli"
+# The same two reviewers as the game (DoodleWizardsGodot/lingo.toml): a string is flagged when either flags it.
+reviewers = ["gemini", "codex_cli"]
+
+# The Claude Code CLI on the developer's login: $0 at the margin.
+[providers.claude_cli]
+model = "sonnet"
+
+# The paid reviewer: every run stops at a quote the user approves (lingo approve). The key is GEMINI_API_KEY.
+[providers.gemini]
+model = "gemini-3.1-pro-preview"
+usd_per_million_input = 2.0
+usd_per_million_output = 12.0
+thinking_tokens_per_call = 1900
+max_output_tokens = 16384
+
+# The second reviewer: the Codex CLI on the developer's ChatGPT login, $0 at the margin.
+[providers.codex_cli]
+model = "gpt-6-luna"
+
+# The cap on everything this project spends. Set at $2 on Thu Dec 17, 2026, as for the
+# marketing texts: the site has about 100 strings. The owner raises it; an agent never does unasked.
+[budget]
+total_usd = 2
+
+# A reviewer's fix is applied only when it passes the checks and a second model agrees.
+[review]
+apply = "agreed"
