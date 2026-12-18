@@ -17,10 +17,9 @@ msgstr "Studio di giochi indie. Doodle Wizards: Un survivors-like su una pagina 
 #. On the studio home page (RippleBitGames): the text of a link preview on social media. Element: html > head > meta.
 #. Web text that wraps: max 100 characters.
 #: ripplebitgames.com/<lang>/
-#, fuzzy
 msgctxt "home/meta@og:description"
 msgid "Indie studio. Now making Doodle Wizards."
-msgstr "Studio di giochi indie. Doodle Wizards: Un survivors-like su una pagina di quaderno."
+msgstr "Studio indie. Ora al lavoro su Doodle Wizards."
 
 #. On the studio home page (RippleBitGames): the label of the language menu (read by screen readers). Element: html > body > main > nav.langs.
 #. Web text that wraps: max 30 characters.
@@ -165,11 +164,11 @@ msgstr "Screenshot, clip di gameplay, logo e scheda informativa."
 
 #. On the Doodle Wizards game page: a paragraph. Element: html > body > main > footer > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
-#. Web text that wraps: max 98 characters.
+#. Web text that wraps: max 163 characters.
 #: ripplebitgames.com/DoodleWizards/<lang>/
 msgctxt "game/p"
-msgid "Made in Godot by <a>RippleBitGames</a>."
-msgstr "Realizzato in Godot da <a>RippleBitGames</a>."
+msgid "Made in Godot by <a1>RippleBitGames</a1>. <a2>Privacy policy</a2>"
+msgstr "Fatto con Godot da <a1>RippleBitGames</a1>. <a2>Informativa sulla privacy</a2>"
 
 #. On the Doodle Wizards press kit page: the page title (browser tab, search results). Element: html > head > title.
 #. Web text that wraps: max 60 characters.
@@ -644,6 +643,292 @@ msgstr "Seguici"
 #. Web text that wraps: max 98 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/p"
+msgid "Made in Godot by <a>RippleBitGames</a>."
+msgstr "Realizzato in Godot da <a>RippleBitGames</a>."
+
+#. On the Doodle Wizards privacy policy: the page title (browser tab, search results). Element: html > head > title.
+#. Web text that wraps: max 73 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/title"
+msgid "Doodle Wizards privacy policy"
+msgstr "Informativa sulla privacy di Doodle Wizards"
+
+#. On the Doodle Wizards privacy policy: the meta description (search results). Element: html > head > meta.
+#. Web text that wraps: max 275 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/meta@description"
+msgid "Privacy policy for Doodle Wizards on Steam, Google Play and the App Store. The game collects no personal data."
+msgstr "Informativa sulla privacy di Doodle Wizards su Steam, Google Play e App Store. Il gioco non raccoglie dati personali."
+
+#. On the Doodle Wizards privacy policy: the title of a link preview on social media. Element: html > head > meta.
+#. Web text that wraps: max 73 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/meta@og:title"
+msgid "Doodle Wizards privacy policy"
+msgstr "Informativa sulla privacy di Doodle Wizards"
+
+#. On the Doodle Wizards privacy policy: the text of a link preview on social media. Element: html > head > meta.
+#. Web text that wraps: max 88 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/meta@og:description"
+msgid "The game collects no personal data."
+msgstr "Il gioco non raccoglie dati personali."
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.crumbs.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 165 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "<a1>RippleBitGames</a1> / <a2>Doodle Wizards</a2> / Privacy policy"
+msgstr "<a1>RippleBitGames</a1> / <a2>Doodle Wizards</a2> / Informativa sulla privacy"
+
+#. On the Doodle Wizards privacy policy: the label of the language menu (read by screen readers). Element: html > body > main > nav.langs.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/nav@aria-label"
+msgid "Language"
+msgstr "Lingua"
+
+#. On the Doodle Wizards privacy policy: the page heading. Element: html > body > main > h1.
+#. Web text that wraps: max 73 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h1"
+msgid "Doodle Wizards privacy policy"
+msgstr "Informativa sulla privacy di Doodle Wizards"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.small.
+#. Web text that wraps: max 70 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "Effective December 17, 2026."
+msgstr "In vigore dal 17 dicembre 2026."
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 460 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "Doodle Wizards is made by Ripple Bit Games LLC, a Pennsylvania company (\"we\", \"us\"). This policy covers the game on Steam (Windows and Steam Deck), on Google Play and on the App Store."
+msgstr "Doodle Wizards è realizzato da Ripple Bit Games LLC, una società della Pennsylvania (\"noi\"). Questa informativa riguarda il gioco su Steam (Windows e Steam Deck), su Google Play e su App Store."
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 43 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "The short version"
+msgstr "In breve"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 298 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "The game does not collect personal data. It sends nothing about you to us. It has no ads, no analytics and no accounts."
+msgstr "Il gioco non raccoglie dati personali. Non ci invia nulla su di te. Non ha pubblicità, analisi né account."
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 85 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "What the game keeps on your device"
+msgstr "Cosa il gioco conserva sul tuo dispositivo"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 115 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "The game saves a few files on your own device:"
+msgstr "Il gioco salva alcuni file sul tuo dispositivo:"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 210 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "Your progress: stages cleared, ink and upgrades, best runs, quests and the Bestiary."
+msgstr "I tuoi progressi: livelli completati, inchiostro e potenziamenti, migliori partite, missioni e il Bestiario."
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 175 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "Your settings: language, volume, display options and control bindings."
+msgstr "Le tue impostazioni: lingua, volume, opzioni dello schermo e comandi."
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 123 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "On a phone, whether you own the full-game unlock."
+msgstr "Su un telefono, se possiedi lo sblocco del gioco completo."
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 343 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game never sends them to us."
+msgstr "Su PC il gioco può anche tenere un file di log tecnico nella stessa cartella. Questi file restano sul tuo dispositivo. Il gioco non ce li invia mai."
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 350 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "Uninstalling the game on a phone deletes them. On Windows they are in <code>%APPDATA%\\Doodle Wizards</code>, and you can delete that folder."
+msgstr "Disinstallare il gioco da un telefono li elimina. Su Windows si trovano in <code>%APPDATA%\\Doodle Wizards</code> e puoi eliminare quella cartella."
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 373 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "Your platform may back up app data, for example Steam Cloud, Google backup or iCloud. That copy is kept by the platform under its own privacy policy."
+msgstr "La tua piattaforma può fare una copia di backup dei dati dell'app, ad esempio Steam Cloud, il backup di Google o iCloud. Quella copia è conservata dalla piattaforma secondo la sua informativa sulla privacy."
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 63 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "What the game does not do"
+msgstr "Cosa il gioco non fa"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 108 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "No analytics, telemetry or crash reporting."
+msgstr "Nessuna analisi, telemetria o segnalazione degli arresti anomali."
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 75 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "No ads, and no advertising ID."
+msgstr "Nessuna pubblicità e nessun ID pubblicitario."
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 55 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "No accounts or logins."
+msgstr "Nessun account o accesso."
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 110 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "No device IDs, location, contacts or photos."
+msgstr "Nessun ID del dispositivo, posizione, contatto o foto."
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 93 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "No online play, chat or leaderboards."
+msgstr "Nessun gioco online, chat o classifica."
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 75 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "The full-game unlock on phones"
+msgstr "Lo sblocco del gioco completo sui telefoni"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 455 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "The phone game is free to download. One in-app purchase unlocks the full game. Google Play or the App Store sells it and takes the payment. We never see your card or payment details."
+msgstr "Il gioco per telefono si scarica gratis. Un acquisto in-app sblocca il gioco completo. Lo vende Google Play o App Store, che si occupa anche del pagamento. Noi non vediamo mai i dati della tua carta o del pagamento."
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 295 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "The store only tells the game whether you own the unlock, so it can open the full game and restore it on a new device."
+msgstr "Lo store dice al gioco solo se possiedi lo sblocco, così può aprire il gioco completo e ripristinarlo su un nuovo dispositivo."
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 323 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "What Google and Apple collect is covered by their own policies: <a1>Google Privacy Policy</a1> and <a2>Apple Privacy Policy</a2>."
+msgstr "Ciò che Google e Apple raccolgono è descritto nelle loro informative: <a1>Informativa sulla privacy di Google</a1> e <a2>Informativa sulla privacy di Apple</a2>."
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "Steam"
+msgstr "Steam"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 445 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "On Steam the game starts Steam so the Steam overlay works. It does not read your Steam profile, friends or stats. What Steam collects is covered by <a>Valve's Privacy Policy</a>."
+msgstr "Su Steam il gioco avvia Steam, così l'overlay di Steam funziona. Non legge il tuo profilo Steam, i tuoi amici o le tue statistiche. Ciò che Steam raccoglie è descritto nell'<a>Informativa sulla privacy di Valve</a>."
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "Children"
+msgstr "Minori"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 190 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "The game collects no personal data from anyone, including children under 13."
+msgstr "Il gioco non raccoglie dati personali da nessuno, nemmeno da bambini sotto i 13 anni."
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 38 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "If you email us"
+msgstr "Se ci scrivi"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 383 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "If you email us, we get your email address and what you write. We use it only to answer you. We do not sell it or share it. Ask us and we will delete it."
+msgstr "Se ci scrivi un'email, riceviamo il tuo indirizzo email e ciò che scrivi. Lo usiamo solo per risponderti. Non lo vendiamo né lo condividiamo. Chiedicelo e lo cancelleremo."
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "Changes"
+msgstr "Modifiche"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 155 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "If this policy changes, we will update this page and its date."
+msgstr "Se questa informativa cambia, aggiorneremo questa pagina e la sua data."
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "Contact"
+msgstr "Contatti"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 135 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "Ripple Bit Games LLC: <a>ripple@ripplebitgames.com</a>"
+msgstr "Ripple Bit Games LLC: <a>ripple@ripplebitgames.com</a>"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > footer > p.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 98 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
 msgid "Made in Godot by <a>RippleBitGames</a>."
 msgstr "Realizzato in Godot da <a>RippleBitGames</a>."
 
