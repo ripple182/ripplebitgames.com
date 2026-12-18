@@ -55,6 +55,7 @@ PAGES = [
     Page("home", "/", "the studio home page (RippleBitGames)", extra_font=False),
     Page("game", "/DoodleWizards/", "the Doodle Wizards game page"),
     Page("press", "/DoodleWizards/press/", "the Doodle Wizards press kit page"),
+    Page("privacy", "/DoodleWizards/privacy/", "the Doodle Wizards privacy policy"),
 ]
 
 # The 404 page holds every language in one file (a script picks one): its strings are the
