@@ -57,12 +57,13 @@
     </nav>
 
     <h1>Política de privacidade de Doodle Wizards</h1>
-    <p class="small">Em vigor desde 17 de dezembro de 2026.</p>
+    <p class="small">Em vigor desde 18 de dezembro de 2026.</p>
 
     <p>Doodle Wizards é feito pela Ripple Bit Games LLC, uma empresa da Pensilvânia ("nós"). Esta política cobre o jogo na Steam (Windows e Steam Deck), no Google Play e na App Store.</p>
 
     <h2>Resumo</h2>
-    <p>O jogo não coleta dados pessoais. Ele não envia nada sobre você para nós. Não tem anúncios, análises nem contas.</p>
+    <p>O jogo não tem anúncios nem contas, e não coleta seu nome, seu e-mail nem nenhum outro dado de contato.</p>
+    <p>No Steam, o jogo pergunta uma única vez se pode nos enviar dados de jogo anônimos e relatórios de falha. Se você disser não, ele não nos envia nada. Você pode mudar a resposta a qualquer momento em Configurações. O jogo no celular nunca pergunta e também nunca envia nada.</p>
 
     <h2>O que o jogo guarda no seu dispositivo</h2>
     <p>O jogo salva alguns arquivos no seu próprio dispositivo:</p>
@@ -71,13 +72,42 @@
       <li>Suas configurações: idioma, volume, opções de tela e teclas de controle.</li>
       <li>No celular, se você tem o desbloqueio do jogo completo.</li>
     </ul>
-    <p>No PC, o jogo também pode guardar um arquivo de registro técnico na mesma pasta. Esses arquivos ficam no seu dispositivo. O jogo nunca os envia para nós.</p>
+    <p>No PC, o jogo também pode guardar um arquivo de registro técnico na mesma pasta. Esses arquivos ficam no seu dispositivo. O jogo não envia nenhum deles para nós, mesmo que você tenha dito sim ao compartilhamento.</p>
     <p>Desinstalar o jogo no celular apaga esses arquivos. No Windows, eles ficam em <code>%APPDATA%\Doodle Wizards</code>, e você pode apagar essa pasta.</p>
     <p>Sua plataforma pode fazer backup dos dados do app, por exemplo Steam Cloud, backup do Google ou iCloud. Essa cópia fica com a plataforma, sob a política de privacidade dela.</p>
 
+    <h2>O que o jogo envia se você disser sim</h2>
+    <p>Esta parte vale só para o jogo no Steam, incluindo a demo. Na primeira vez que o jogo abre, ele pergunta se você quer compartilhar dados de jogo e relatórios de falha conosco. Nada é enviado antes de você responder, e nada é enviado se você disser não.</p>
+    <p>Você pode mudar a resposta a qualquer momento em Configurações, em Acessibilidade, na opção Compartilhar dados de jogo. Ao desativá-la, os dois deixam de ser enviados de uma vez.</p>
+    <h3>Dados de jogo</h3>
+    <p>Se você disse sim, o jogo envia duas mensagens pequenas por partida: uma quando a partida começa e outra quando termina. Elas nos mostram onde os jogadores perdem e onde desistem, para que possamos corrigir as partes difíceis e as chatas. Elas contêm:</p>
+    <ul class="features">
+      <li>A versão do jogo e se é a demo ou o jogo completo.</li>
+      <li>Se foi a sua primeira partida.</li>
+      <li>Como a partida terminou, quanto tempo durou e o nível que você alcançou.</li>
+      <li>Que tipo de golpe encerrou a partida, qual monstro estava mais perto e se o chefão final apareceu.</li>
+      <li>Os upgrades oferecidos a cada subida de nível e o que você escolheu.</li>
+      <li>Um número aleatório novo a cada partida. Ele nunca é salvo, então nada liga duas partidas entre si nem a você.</li>
+    </ul>
+    <p>Os dados de jogo são guardados para nós pelo PostHog, nos Estados Unidos. Configuramos o PostHog para descartar o endereço de internet de onde vem a mensagem, para não deduzir nenhuma localização a partir dele e para não manter perfil de nenhuma pessoa.</p>
+    <h3>Relatórios de falha</h3>
+    <p>Se você disse sim e o jogo travar ou encontrar um erro interno, ele nos envia um relatório para que possamos achar e corrigir o defeito. Um relatório contém:</p>
+    <ul class="features">
+      <li>O que deu errado e em que parte do código do jogo.</li>
+      <li>A versão do jogo e se é a demo ou o jogo completo.</li>
+      <li>Detalhes técnicos do seu dispositivo: o sistema operacional e sua versão, a placa de vídeo e seu driver, o processador, a memória e o espaço livre em disco, e o tamanho das suas telas.</li>
+      <li>Depois de uma falha, um pequeno instantâneo da memória do jogo naquele momento, que é o que nos permite achar o defeito.</li>
+    </ul>
+    <p>Um relatório não contém nenhum nome seu nem do seu PC, nenhum nome ou ID do Steam, nenhum número de instalação, nenhum dado de save e nenhuma captura de tela. O jogo envia no máximo 10 relatórios por dia.</p>
+    <p>Um relatório pode incluir as pastas de onde o jogo e seus arquivos foram carregados, e uma pasta no seu PC pode ter o seu nome de usuário do Windows. O jogo remove nomes de usuário do texto que envia, e configuramos o Sentry para removê-los do resto do relatório antes de ele ser guardado.</p>
+    <p>Os relatórios de falha são guardados para nós pelo Sentry, nos Estados Unidos. Configuramos o Sentry para não guardar o endereço de internet de onde vem o relatório.</p>
+    <h3>O que fazemos com isso</h3>
+    <p>Usamos os dados de jogo e os relatórios de falha apenas para corrigir e melhorar o jogo. Não os vendemos, não os compartilhamos com mais ninguém nem os usamos para publicidade. O PostHog e o Sentry os tratam apenas em nosso nome: <a href="https://posthog.com/privacy">Política de Privacidade do PostHog</a> e <a href="https://sentry.io/privacy/">Política de Privacidade do Sentry</a>.</p>
+    <p>Os dados de jogo são mantidos por até um ano e os relatórios de falha por até 30 dias. Nenhum deles contém seu nome ou conta, então não temos como saber quais mensagens vieram de você. Eles são apagados automaticamente quando esse prazo acaba.</p>
+
     <h2>O que o jogo não faz</h2>
     <ul class="features">
-      <li>Sem análises, telemetria nem relatórios de falhas.</li>
+      <li>Nenhum dado de jogo e nenhum relatório de falha, a menos que você tenha dito sim no Steam, e nunca no celular.</li>
       <li>Sem anúncios e sem ID de publicidade.</li>
       <li>Sem contas nem logins.</li>
       <li>Sem IDs de dispositivo, localização, contatos nem fotos.</li>
@@ -93,7 +123,7 @@
     <p>Na Steam, o jogo inicia a Steam para que a sobreposição da Steam funcione. Ele não lê seu perfil, seus amigos nem suas estatísticas da Steam. O que a Steam coleta está na <a href="https://store.steampowered.com/privacy_agreement/">Política de Privacidade da Valve</a>.</p>
 
     <h2>Crianças</h2>
-    <p>O jogo não coleta dados pessoais de ninguém, inclusive de crianças com menos de 13 anos.</p>
+    <p>O jogo não coleta nome, conta nem dados de contato de ninguém, inclusive de crianças menores de 13 anos. A pergunta sobre dados de jogo e relatórios de falha é a mesma para todos os jogadores, e a resposta pode ser mudada em Configurações a qualquer momento.</p>
 
     <h2>Se você nos enviar um e-mail</h2>
     <p>Se você nos enviar um e-mail, recebemos seu endereço de e-mail e o que você escrever. Usamos só para responder a você. Não vendemos nem compartilhamos. Peça e nós apagamos.</p>

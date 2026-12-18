@@ -700,8 +700,8 @@ msgstr "Doodle Wizards プライバシーポリシー"
 #. Web text that wraps: max 70 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "Effective December 17, 2026."
-msgstr "2026年12月17日施行。"
+msgid "Effective December 18, 2026."
+msgstr "2026年12月18日付で施行します。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 460 characters.
@@ -718,11 +718,18 @@ msgid "The short version"
 msgstr "かんたんな説明"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 298 characters.
+#. Web text that wraps: max 288 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "The game does not collect personal data. It sends nothing about you to us. It has no ads, no analytics and no accounts."
-msgstr "このゲームは個人データを収集しません。あなたに関する情報を当社に送ることもありません。広告も、分析も、アカウントもありません。"
+msgid "The game has no ads and no accounts, and it does not collect your name, email address or any other contact details."
+msgstr "このゲームには広告もアカウントもありません。お名前やメールアドレスなど、連絡先にあたる情報も集めません。"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 578 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "On Steam the game asks you once whether it may send us anonymous play data and crash reports. If you say no, it sends us nothing. You can change your answer at any time in Settings. The phone game never asks and never sends either."
+msgstr "Steam版では、匿名のプレイデータとクラッシュレポートを私たちに送ってよいかどうかを、最初に一度だけたずねます。「いいえ」を選ぶと、何も送られません。答えはいつでも設定で変えられます。スマートフォン版はたずねることもなく、何も送りません。"
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 85 characters.
@@ -760,11 +767,11 @@ msgid "On a phone, whether you own the full-game unlock."
 msgstr "スマートフォンでは、完全版の購入済みかどうか。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 343 characters.
+#. Web text that wraps: max 430 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game never sends them to us."
-msgstr "PCでは、同じフォルダに技術的なログファイルも保存されることがあります。これらのファイルは端末の中にとどまり、ゲームが当社に送ることはありません。"
+msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game sends none of them to us, even if you said yes to sharing."
+msgstr "PCでは、同じフォルダーに技術的なログファイルが作られることもあります。このファイルはお使いの端末の中にとどまります。共有に「はい」と答えていても、ゲームがこれを私たちに送ることはありません。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
@@ -782,6 +789,168 @@ msgid "Your platform may back up app data, for example Steam Cloud, Google backu
 msgstr "お使いのプラットフォームが、Steamクラウド、Googleバックアップ、iCloudなどでアプリのデータをバックアップする場合があります。そのコピーは、プラットフォーム自身のプライバシーポリシーに従って、プラットフォームが保管します。"
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 85 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h2"
+msgid "What the game sends if you say yes"
+msgstr "「はい」と答えたときに送られるもの"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 578 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "This part covers the game on Steam only, the demo included. The first time the game starts it asks whether you want to share play data and crash reports with us. Nothing is sent before you answer, and nothing is sent if you say no."
+msgstr "この部分は、体験版もふくむSteam版だけの話です。ゲームを初めて起動すると、プレイデータとクラッシュレポートを私たちと共有するかどうかをたずねます。答えるまでは何も送られず、「いいえ」を選んだ場合も何も送られません。"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 328 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "You can change your answer at any time in Settings, under Accessibility, with Share play data. Switching it off stops both at once."
+msgstr "答えはいつでも、設定の「アクセシビリティ」にある「プレイデータを共有」で変えられます。これをオフにすると、両方がいっぺんに止まります。"
+
+#. On the Doodle Wizards privacy policy: a heading. Element: html > body > main > h3.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h3"
+msgid "Play data"
+msgstr "プレイデータ"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 543 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "If you said yes, the game sends two small messages for each run: one when the run starts and one when it ends. They tell us where players fall and where they stop, so we can fix the hard and the dull parts. They hold:"
+msgstr "「はい」と答えた場合、ゲームは1回のプレイにつき2つの小さなメッセージを送ります。プレイを始めたときに1つ、終えたときに1つです。プレイヤーがどこでやられ、どこでやめてしまうのかがわかるので、むずかしすぎる所や退屈な所を直せます。内容は次のとおりです。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 160 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "The game's version, and whether it is the demo or the full game."
+msgstr "ゲームのバージョンと、体験版か製品版か。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 75 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "Whether it was your first run."
+msgstr "最初のプレイだったかどうか。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 160 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "How the run ended, how long it lasted and the level you reached."
+msgstr "プレイの終わり方、プレイ時間、到達したレベル。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 235 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "What kind of hit ended the run, which monster was nearest, and whether the final boss arrived."
+msgstr "どんな攻撃でやられたか、いちばん近くにいたモンスター、ラスボスが現れたかどうか。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 175 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "The upgrades you were offered at each level-up and the one you picked."
+msgstr "レベルアップのたびに示された強化と、選んだもの。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 273 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "A random number made new for every run. It is never saved, so nothing links two runs to each other or to you."
+msgstr "プレイごとに新しく作られるランダムな数字。保存はされないので、2回のプレイどうしや、あなたとの結びつきはありません。"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 520 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "Play data is stored for us by PostHog, in the United States. We have set PostHog to throw away the internet address a message arrives from, to work out no location from it, and to keep no profile of a person."
+msgstr "プレイデータは、アメリカのPostHogが私たちにかわって保管します。PostHogは、メッセージの送信元のインターネットアドレスを捨て、そこから場所を割り出さず、個人のプロフィールも作らないように設定してあります。"
+
+#. On the Doodle Wizards privacy policy: a heading. Element: html > body > main > h3.
+#. Web text that wraps: max 33 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h3"
+msgid "Crash reports"
+msgstr "クラッシュレポート"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 335 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "If you said yes and the game crashes or hits an internal error, it sends us a report so we can find and fix the fault. A report holds:"
+msgstr "「はい」と答えていて、ゲームがクラッシュしたり内部エラーが起きたりしたときは、原因を見つけて直せるように、私たちにレポートが送られます。レポートの内容は次のとおりです。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 113 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "What went wrong and where in the game's code."
+msgstr "何が起きたか、ゲームのコードのどこで起きたか。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 455 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "Technical details of your device: the operating system and its version, the graphics card and its driver, the processor, the memory and free disk space, and the size of your screens."
+msgstr "お使いの端末の技術的な情報。OSとそのバージョン、グラフィックカードとドライバー、プロセッサー、メモリーとディスクの空き容量、画面の大きさです。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 265 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "After a crash, a small snapshot of the game's memory at that moment, which is what lets us find the fault."
+msgstr "クラッシュのあとに、その時点のゲームのメモリーを小さく写し取ったもの。これがあるから原因を見つけられます。"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 403 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "A report holds no name for you or your PC, no Steam name or ID, no installation number, no save data and no screenshots. The game sends at most 10 reports a day."
+msgstr "レポートには、あなたやお使いのPCの名前、Steamの名前やID、インストール番号、セーブデータ、スクリーンショットは入りません。ゲームが送るレポートは、1日に多くても10件です。"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 683 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "A report can include the folders the game and its files were loaded from, and a folder on your PC can have your Windows user name in it. The game removes user names from the text it sends, and we have set Sentry to remove them from the rest of a report before it is stored."
+msgstr "レポートには、ゲームやそのファイルが読み込まれたフォルダーが含まれることがあり、PCのフォルダー名にWindowsのユーザー名が入っている場合があります。ゲームは送るテキストからユーザー名を取りのぞき、レポートの残りの部分も、保管される前にSentryが取りのぞくように設定してあります。"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 350 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "Crash reports are stored for us by Sentry, in the United States. We have set Sentry not to store the internet address a report arrives from."
+msgstr "クラッシュレポートは、アメリカのSentryが私たちにかわって保管します。Sentryは、レポートの送信元のインターネットアドレスを保管しないように設定してあります。"
+
+#. On the Doodle Wizards privacy policy: a heading. Element: html > body > main > h3.
+#. Web text that wraps: max 45 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/h3"
+msgid "What we do with it"
+msgstr "集めた情報の使いみち"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 663 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "We use play data and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. PostHog and Sentry handle them only on our behalf: <a1>PostHog Privacy Policy</a1> and <a2>Sentry Privacy Policy</a2>."
+msgstr "プレイデータとクラッシュレポートは、ゲームを直して良くするためだけに使います。売ったり、ほかの誰かと共有したり、広告に使ったりはしません。PostHogとSentryは、私たちにかわって扱うだけです。<a1>PostHogのプライバシーポリシー</a1>、<a2>Sentryのプライバシーポリシー</a2>。"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 525 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "Play data is kept for up to one year and crash reports for up to 30 days. Neither holds your name or account, so we cannot tell which messages came from you. They are deleted automatically when that time is up."
+msgstr "プレイデータは最長1年、クラッシュレポートは最長30日間保管されます。どちらにもお名前やアカウントは入っていないので、どのメッセージがあなたから届いたのかは私たちにもわかりません。期限が来ると自動的に削除されます。"
+
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 63 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/h2"
@@ -789,11 +958,11 @@ msgid "What the game does not do"
 msgstr "ゲームがしないこと"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 108 characters.
+#. Web text that wraps: max 213 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "No analytics, telemetry or crash reporting."
-msgstr "分析、テレメトリ、クラッシュレポートはありません。"
+msgid "No play data and no crash reports unless you said yes on Steam, and never on a phone."
+msgstr "Steamで「はい」と答えないかぎり、プレイデータもクラッシュレポートも送られません。スマートフォンでは、どちらも送られません。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 75 characters.
@@ -875,11 +1044,11 @@ msgid "Children"
 msgstr "子どもについて"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 190 characters.
+#. Web text that wraps: max 568 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "The game collects no personal data from anyone, including children under 13."
-msgstr "このゲームは、13歳未満の子どもを含め、だれからも個人データを収集しません。"
+msgid "The game collects no name, account or contact details from anyone, including children under 13. The question about play data and crash reports is the same for every player, and the answer can be changed in Settings at any time."
+msgstr "ゲームは、13歳未満のお子さまをふくむ誰からも、名前、アカウント、連絡先を集めません。プレイデータとクラッシュレポートについての質問はどのプレイヤーにも同じで、答えはいつでも設定で変えられます。"
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 38 characters.
