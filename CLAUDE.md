@@ -1,7 +1,7 @@
 # ripplebitgames.com
 
 This is the public static site for RippleBitGames and its game Doodle Wizards.
-GitHub Pages serves `docs/` at https://ripplebitgames.com. There is no build step. It is plain HTML and CSS.
+GitHub Pages serves `docs/` at https://ripplebitgames.com. It is plain HTML and CSS. The only build step is for translations: the translated pages are written by `tools/i18n/build.py` (see Translation).
 
 ## Public repo
 
@@ -20,6 +20,8 @@ GitHub Pages serves `docs/` at https://ripplebitgames.com. There is no build ste
 - `docs/404.html`: lowercase redirect and not-found page. One file for every language: its script picks the text from the path, then from the browser's language.
 - `docs/assets/`: `site.css` and images.
 - `docs/CNAME` and `docs/.nojekyll`. Don't delete these.
+- `tools/i18n/`: the translation scripts (extract, build, check). Not served.
+- `translations/`: `messages.pot` (written by `extract.py`) and one `<code>.po` per language (lingo's). `lingo.toml` at the root.
 
 ## Paths
 
@@ -52,6 +54,21 @@ The Steam wishlist button links to app 5816900 with `utm_source=website` and `ut
 
 ## Translation
 
-Translated text goes through `lingo` (its MCP server, in `.mcp.json`, or `lingo <command> --json`), following the shared `/lingo:translate` skill: its order, money rules and exit codes apply here. Never write a translation by hand or ask a model for one directly.
-This repo has no `lingo.toml` yet. Until one exists, say so and stop rather than improvise; moving a project onto lingo is lingo's `docs/adopting.md`.
-The translated text here is HTML, which lingo does not read: adopting lingo needs an extract step first (lingo reads only `.po` and plain-text folders). It lives in `docs/<lang>/`, `docs/DoodleWizards/<lang>/`, `docs/DoodleWizards/press/<lang>/` (12 languages each, plus English at the folder's root) and `docs/404.html` (every language in one file).
+Translated text goes through `lingo` (its MCP server, in `.mcp.json`, or `lingo <command> --game . --json`), following the shared `/lingo:translate` skill: its order, money rules and exit codes apply here. Never write a translation by hand or ask a model for one directly. A paid step (the `gemini` review) stops at a quote: show it and stop; only the user runs `lingo approve`.
+
+The English pages are the source. The translated pages (`docs/<lang>/`, `docs/DoodleWizards/<lang>/`, `docs/DoodleWizards/press/<lang>/`, 12 languages each) and the language table in `docs/404.html` are written by `tools/i18n/build.py` from the English page and `translations/<code>.po`. **Never edit a translated page by hand**: the next build overwrites it. Edit the English page, then:
+
+1. `python tools/i18n/extract.py`: writes `translations/messages.pot` from the English pages (one entry per string; `msgctxt` is `<page>/<element>`).
+2. `lingo sync`: merges every `.po` with it. A changed English string loses its old translation.
+3. `lingo translate <codes>` (or all, with no codes): the new and changed strings, through the game's glossary (`lingo.toml`). `--dry-run` first shows what it would send.
+4. `lingo check`: must exit 0. (`lingo review` only when the user asks: it is paid.)
+5. `python tools/i18n/build.py`: writes the translated pages.
+6. `python tools/i18n/check.py`: fails when any of the above is out of date (the template, a `.po`, lingo's checks, a built page, or a translation that lost a tag). Run it before pushing a change to an English page or a `.po`.
+
+What the build changes besides the words, per language (`tools/i18n/pages.py` `frame`): `lang`, the canonical and `og:url` address, the language menu's current page, links to the site's own translated pages, the second font for Cyrillic and CJK (not on the studio home, as before), and on the press kit that language's own screenshots, clips, zip and (zh) logo. The press kit's translated media and their English alt texts are in `tools/i18n/press_media.html`. A string that is a name only (RippleBitGames, Godot, the social sites), an address or has no letters is not translated (`pages.NAMES`).
+
+Inline tags with attributes are shown to lingo without them (`<a>`, or `<a1>`, `<a2>`): the build puts the addresses back. A translation whose tags or `{size}`, `{w}`, `{h}` differ from its English is refused and the English shown instead.
+
+**A new page:** give the English page a language menu (`<nav class="langs">`) and the `hreflang` links like the others, add a `Page` to `PAGES` in `tools/i18n/pages.py`, then steps 1 to 6.
+
+The `.po` files were first filled from the pages already on the site by `tools/i18n/seed.py` (one-time, Thu Dec 17, 2026). The home page's `og:description` was a copy of its meta description in every language, so it is marked fuzzy: the build still shows it until `lingo translate` writes a real one.

@@ -1,0 +1,676 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: RippleBitGames website\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. On the studio home page (RippleBitGames): the meta description (search results). Element: html > head > meta.
+#. Web text that wraps: max 205 characters.
+#: ripplebitgames.com/<lang>/
+msgctxt "home/meta@description"
+msgid "Indie game studio. Now making Doodle Wizards, a survivors-like on a notebook page."
+msgstr "独立游戏工作室。Doodle Wizards：笔记本纸页上的类幸存者游戏。"
+
+#. On the studio home page (RippleBitGames): the text of a link preview on social media. Element: html > head > meta.
+#. Web text that wraps: max 100 characters.
+#: ripplebitgames.com/<lang>/
+#, fuzzy
+msgctxt "home/meta@og:description"
+msgid "Indie studio. Now making Doodle Wizards."
+msgstr "独立游戏工作室。Doodle Wizards：笔记本纸页上的类幸存者游戏。"
+
+#. On the studio home page (RippleBitGames): the label of the language menu (read by screen readers). Element: html > body > main > nav.langs.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/<lang>/
+msgctxt "home/nav@aria-label"
+msgid "Language"
+msgstr "语言"
+
+#. On the studio home page (RippleBitGames): a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 45 characters.
+#: ripplebitgames.com/<lang>/
+msgctxt "home/p"
+msgid "Indie game studio."
+msgstr "独立游戏工作室。"
+
+#. On the studio home page (RippleBitGames): a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/<lang>/
+msgctxt "home/h2"
+msgid "Now making"
+msgstr "正在制作"
+
+#. On the studio home page (RippleBitGames): a bold name. Element: html > body > main > a.card > span > strong.
+#. Web text that wraps: max 35 characters.
+#: ripplebitgames.com/<lang>/
+msgctxt "home/strong"
+msgid "Doodle Wizards"
+msgstr "Doodle Wizards"
+
+#. On the studio home page (RippleBitGames): a short line. Element: html > body > main > a.card > span.
+#. Web text that wraps: max 183 characters.
+#: ripplebitgames.com/<lang>/
+msgctxt "home/span"
+msgid "A survivors-like on a notebook page. Coming to Steam, iPhone and Android."
+msgstr "笔记本纸页上的类幸存者游戏。即将登陆 Steam、iPhone 和 Android。"
+
+#. On the Doodle Wizards game page: the page title (browser tab, search results). Element: html > head > title.
+#. Web text that wraps: max 35 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/title"
+msgid "Doodle Wizards"
+msgstr "涂鸦法师 Doodle Wizards"
+
+#. On the Doodle Wizards game page: the meta description (search results). Element: html > head > meta.
+#. Web text that wraps: max 265 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/meta@description"
+msgid "A survivors-like on a notebook page. Coming to Steam, iPhone and Android. Made in Godot by RippleBitGames."
+msgstr "笔记本纸页上的类幸存者游戏。即将登陆 Steam、iPhone 和 Android。由 RippleBitGames 使用 Godot 制作。"
+
+#. On the Doodle Wizards game page: the title of a link preview on social media. Element: html > head > meta.
+#. Web text that wraps: max 35 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/meta@og:title"
+msgid "Doodle Wizards"
+msgstr "涂鸦法师 Doodle Wizards"
+
+#. On the Doodle Wizards game page: the text of a link preview on social media. Element: html > head > meta.
+#. Web text that wraps: max 183 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/meta@og:description"
+msgid "A survivors-like on a notebook page. Coming to Steam, iPhone and Android."
+msgstr "笔记本纸页上的类幸存者游戏。即将登陆 Steam、iPhone 和 Android。"
+
+#. On the Doodle Wizards game page: a paragraph. Element: html > body > main > p.crumbs.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 95 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/p"
+msgid "<a>RippleBitGames</a> / Doodle Wizards"
+msgstr "<a>RippleBitGames</a> / 涂鸦法师"
+
+#. On the Doodle Wizards game page: the label of the language menu (read by screen readers). Element: html > body > main > nav.langs.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/nav@aria-label"
+msgid "Language"
+msgstr "语言"
+
+#. On the Doodle Wizards game page: an image's alt text (read by screen readers). Element: html > body > main > img.banner.
+#. Web text that wraps: max 265 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/img@alt"
+msgid "Doodle Wizards: a pencil wizard in a pink hat fires ink shards at doodled monsters on lined notebook paper"
+msgstr "涂鸦法师：戴粉色帽子的铅笔魔法师向横线笔记本纸上的涂鸦怪物发射墨水碎片"
+
+#. On the Doodle Wizards game page: the page heading. Element: html > body > main > h1.
+#. Web text that wraps: max 35 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/h1"
+msgid "Doodle Wizards"
+msgstr "涂鸦法师 Doodle Wizards"
+
+#. On the Doodle Wizards game page: a paragraph. Element: html > body > main > p.pitch.
+#. Web text that wraps: max 90 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/p"
+msgid "A survivors-like on a notebook page."
+msgstr "笔记本纸页上的类幸存者游戏。"
+
+#. On the Doodle Wizards game page: a short line. Element: html > body > main > span.badge.
+#. Web text that wraps: max 88 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/span"
+msgid "Coming to Steam, iPhone and Android"
+msgstr "即将登陆 Steam、iPhone 和 Android"
+
+#. On the Doodle Wizards game page: a link or button. Element: html > body > main > p > a.button.
+#. Web text that wraps: max 43 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/a"
+msgid "Wishlist on Steam"
+msgstr "Steam: 添加至您的愿望单"
+
+#. On the Doodle Wizards game page: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/h2"
+msgid "Follow along"
+msgstr "关注我们"
+
+#. On the Doodle Wizards game page: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 55 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/h2"
+msgid "For press and creators"
+msgstr "媒体与创作者"
+
+#. On the Doodle Wizards game page: a link or button. Element: html > body > main > p > a.button.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/a"
+msgid "Press kit"
+msgstr "媒体资料包"
+
+#. On the Doodle Wizards game page: a short line. Element: html > body > main > p > span.small.
+#. Web text that wraps: max 128 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/span"
+msgid "Screenshots, gameplay clips, logo and a fact sheet."
+msgstr "截图、游戏片段、标志和游戏资料。"
+
+#. On the Doodle Wizards game page: a paragraph. Element: html > body > main > footer > p.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 98 characters.
+#: ripplebitgames.com/DoodleWizards/<lang>/
+msgctxt "game/p"
+msgid "Made in Godot by <a>RippleBitGames</a>."
+msgstr "由 <a>RippleBitGames</a> 使用 Godot 制作。"
+
+#. On the Doodle Wizards press kit page: the page title (browser tab, search results). Element: html > head > title.
+#. Web text that wraps: max 60 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/title"
+msgid "Doodle Wizards press kit"
+msgstr "涂鸦法师 Doodle Wizards 媒体资料包"
+
+#. On the Doodle Wizards press kit page: the meta description (search results). Element: html > head > meta.
+#. Web text that wraps: max 300 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/meta@description"
+msgid "Press kit for Doodle Wizards, a survivors-like on a notebook page: fact sheet, screenshots, clips, logo and capsule art."
+msgstr "涂鸦法师的媒体资料包。这是一款笔记本纸页上的类幸存者游戏。内含游戏资料、截图、片段、标志和宣传图。"
+
+#. On the Doodle Wizards press kit page: the title of a link preview on social media. Element: html > head > meta.
+#. Web text that wraps: max 60 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/meta@og:title"
+msgid "Doodle Wizards press kit"
+msgstr "涂鸦法师 Doodle Wizards 媒体资料包"
+
+#. On the Doodle Wizards press kit page: the text of a link preview on social media. Element: html > head > meta.
+#. Web text that wraps: max 133 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/meta@og:description"
+msgid "Fact sheet, screenshots, clips, logo and capsule art."
+msgstr "游戏资料、截图、片段、标志和宣传图。"
+
+#. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > p.crumbs.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 153 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/p"
+msgid "<a1>RippleBitGames</a1> / <a2>Doodle Wizards</a2> / Press kit"
+msgstr "<a1>RippleBitGames</a1> / <a2>涂鸦法师</a2> / 媒体资料包"
+
+#. On the Doodle Wizards press kit page: the label of the language menu (read by screen readers). Element: html > body > main > nav.langs.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/nav@aria-label"
+msgid "Language"
+msgstr "语言"
+
+#. On the Doodle Wizards press kit page: the page heading. Element: html > body > main > h1.
+#. Web text that wraps: max 60 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h1"
+msgid "Doodle Wizards press kit"
+msgstr "涂鸦法师 Doodle Wizards 媒体资料包"
+
+#. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > p.pitch.
+#. Web text that wraps: max 90 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/p"
+msgid "A survivors-like on a notebook page."
+msgstr "笔记本纸页上的类幸存者游戏。"
+
+#. On the Doodle Wizards press kit page: a link or button. Element: html > body > main > p > a.button.
+#. {size} is the zip file's size in megabytes.
+#. Web text that wraps: max 93 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/a"
+msgid "Download everything (.zip, {size} MB)"
+msgstr "下载全部（.zip，{size} MB）"
+
+#. On the Doodle Wizards press kit page: a short line. Element: html > body > main > p > span.small.
+#. Web text that wraps: max 205 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/span"
+msgid "Logo, capsule art, screenshots and gameplay clips. Use any of it in your coverage."
+msgstr "标志、宣传图、截图和游戏片段。报道中可随意使用。"
+
+#. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > p.small.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 235 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/p"
+msgid "Jump to: <a1>Screenshots</a1> · <a2>Clips</a2> · <a3>Logo and capsules</a3> · <a4>Contact</a4>"
+msgstr "跳转到：<a1>截图</a1> · <a2>片段</a2> · <a3>标志和宣传图</a3> · <a4>联系方式</a4>"
+
+#. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h2"
+msgid "Fact sheet"
+msgstr "游戏资料"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Title"
+msgstr "名称"
+
+#. On the Doodle Wizards press kit page: a fact sheet value. Element: html > body > main > table.facts > tr > td.
+#. Web text that wraps: max 35 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/td"
+msgid "Doodle Wizards"
+msgstr "涂鸦法师 Doodle Wizards"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Developer"
+msgstr "开发者"
+
+#. On the Doodle Wizards press kit page: a fact sheet value. Element: html > body > main > table.facts > tr > td.
+#. Web text that wraps: max 98 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/td"
+msgid "RippleBitGames (Ripple, solo developer)"
+msgstr "RippleBitGames（Ripple，个人开发者）"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Genre"
+msgstr "类型"
+
+#. On the Doodle Wizards press kit page: a fact sheet value. Element: html > body > main > table.facts > tr > td.
+#. Web text that wraps: max 90 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/td"
+msgid "3D survivors-like / action roguelike"
+msgstr "3D 类幸存者 / 动作 Roguelike"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Platforms"
+msgstr "平台"
+
+#. On the Doodle Wizards press kit page: a fact sheet value. Element: html > body > main > table.facts > tr > td.
+#. Web text that wraps: max 110 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/td"
+msgid "Windows (Steam), Steam Deck, iPhone, Android"
+msgstr "Windows（Steam）、Steam Deck、iPhone、Android"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Release date"
+msgstr "发售日期"
+
+#. On the Doodle Wizards press kit page: a fact sheet value. Element: html > body > main > table.facts > tr > td.
+#. Web text that wraps: max 38 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/td"
+msgid "To be announced"
+msgstr "待公布"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Price"
+msgstr "价格"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Engine"
+msgstr "引擎"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Status"
+msgstr "状态"
+
+#. On the Doodle Wizards press kit page: a fact sheet value. Element: html > body > main > table.facts > tr > td.
+#. Web text that wraps: max 90 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/td"
+msgid "In development. No public build yet."
+msgstr "开发中，暂无公开版本。"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Steam page"
+msgstr "Steam 页面"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 63 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "App Store and Google Play"
+msgstr "App Store 和 Google Play"
+
+#. On the Doodle Wizards press kit page: a fact sheet value. Element: html > body > main > table.facts > tr > td.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/td"
+msgid "Coming soon"
+msgstr "即将上线"
+
+#. On the Doodle Wizards press kit page: a fact sheet label. Element: html > body > main > table.facts > tr > th.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/th"
+msgid "Contact"
+msgstr "联系方式"
+
+#. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 35 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h2"
+msgid "About the game"
+msgstr "游戏简介"
+
+#. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 625 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/p"
+msgid "A 3D survivors-like set on a notebook page: draw spells, grow absurd builds, survive the doodle horde. Pick one of 8 drawing wizards, from Pencil to Paint. Win a page in 10 minutes, or take the portal and push your build further. Plays on Steam Deck."
+msgstr "笔记本纸页上的 3D 类幸存者游戏：画出咒语，叠出离谱流派，在涂鸦怪潮中活下来。从铅笔到画笔，8 位绘画魔法师任你挑选。10 分钟拿下一页，或者踏进传送门，把流派推得更远。支持 Steam Deck。"
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 205 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "Cast spells by drawing them. A spiral is a Dust Devil, a hook is a Rainbow Streak."
+msgstr "画出咒语来施放。画个螺旋就是尘卷风，画个钩就是彩虹光带。"
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 260 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "Eight wizards, each a different art tool, like Pencil, Chalk, Paint and Marker. Each has its own spells."
+msgstr "8 位魔法师，各是一种不同的画具，比如铅笔、粉笔、画笔和马克笔。每位都有自己的咒语。"
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 135 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "Level up and pile on spells until the page is covered."
+msgstr "不断升级、叠加咒语，直到整页都被画满。"
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 290 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "Four stages, each with its own boss: the Eraser King, the Electric Sharpener, the Inkwell and the Crayon Box Dragon."
+msgstr "4 个关卡，各有自己的首领：橡皮大王、电动卷笔刀、墨水瓶和蜡笔盒巨龙。"
+
+#. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 45 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h2"
+msgid "From the developer"
+msgstr "开发者的话"
+
+#. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > blockquote > p.
+#. Web text that wraps: max 310 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/p"
+msgid "I'm a corporate software engineer, and I wanted a fun project I could work on with my kids. They're most of the inspiration."
+msgstr "我是一名企业软件工程师，想要一个能和自己的孩子们一起做的有趣项目。大部分灵感都来自他们。"
+
+#. On the Doodle Wizards press kit page: a footer line. Element: html > body > main > blockquote > footer.
+#. Web text that wraps: max 95 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/footer"
+msgid "Ripple, solo developer, RippleBitGames"
+msgstr "Ripple，RippleBitGames 个人开发者"
+
+#. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2#screenshots.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h2"
+msgid "Screenshots"
+msgstr "截图"
+
+#. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > p.small.
+#. Web text that wraps: max 103 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/p"
+msgid "1920 × 1080. Click one for the full size."
+msgstr "1920 × 1080。点击查看原图。"
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
+#. Web text that wraps: max 338 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "The Pencil wizard nails the Graphite Shard gesture, firing pencil shards at the Wastepaper Basket mini-boss on a lined sketchbook page."
+msgstr "铅笔魔法师精准画出石墨碎片的手势，朝横线素描本纸页上的废纸篓小首领射出铅笔碎片。"
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
+#. Web text that wraps: max 453 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "The Marker wizard stands next to the Crayon Box Dragon as it breathes a rainbow of crayon colors across a paint-splattered art studio floor, with paint cans and erasers crowding in."
+msgstr "马克笔魔法师站在蜡笔盒巨龙旁边，巨龙在溅满颜料的画室地板上喷出一道彩虹般的蜡笔色彩，颜料罐和橡皮擦正围拢过来。"
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
+#. Shown on the translated pages only (each language's own screenshots and clips).
+#. Web text that wraps: max 385 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "The Paint wizard draws the Paint Splash gesture and gets a Perfect, while the Crayon Box Dragon and a crowd of art supplies push in across the Art Studio."
+msgstr "画笔魔法师画出颜料泼溅的手势，拿到“完美！”，蜡笔盒巨龙和一大群美术用品正从画室各处逼近。"
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
+#. Shown on the translated pages only (each language's own screenshots and clips).
+#. Web text that wraps: max 368 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "The Paint wizard stands on a notebook page as the Eraser King, a big pink eraser stuck with pencils, charges in, with a blue paint splash overhead."
+msgstr "画笔魔法师站在笔记本纸页上，橡皮大王（一块插满铅笔的粉色大橡皮）正冲过来，上方是一团蓝色颜料。"
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
+#. Web text that wraps: max 370 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "The small Charcoal wizard dodges at the mouth of the Marker Whale, a red whale with a rainbow fin of marker caps, while soot bombs go off around it."
+msgstr "小小的炭笔魔法师在马克笔鲸鱼嘴边闪躲，这头红色鲸鱼长着由马克笔笔帽组成的彩虹鳍，四周烟灰炸弹接连爆开。"
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
+#. Shown on the translated pages only (each language's own screenshots and clips).
+#. Web text that wraps: max 330 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "Eraser Form: the monsters turn back into pencil sketches, and the wizard, now a living pink eraser, rubs them off the notebook page."
+msgstr "橡皮形态：怪物都变回铅笔草图，魔法师变成一块活的粉色橡皮，把它们从笔记本纸页上擦掉。"
+
+#. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2#clips.
+#. Web text that wraps: max 35 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h2"
+msgid "Gameplay clips"
+msgstr "游戏片段"
+
+#. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > p.small.
+#. Shown on the translated pages only (each language's own screenshots and clips).
+#. Web text that wraps: max 185 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/p"
+msgid "616 × 346 MP4, no audio. Right-click to save, or grab them all in the zip."
+msgstr "616 × 346 MP4，无音频。右键另存，或在 zip 包里一次拿到全部。"
+
+#. On the Doodle Wizards press kit page: a video's label (read by screen readers). Element: html > body > main > div.gallery > figure > video.
+#. Shown on the translated pages only (each language's own screenshots and clips).
+#. Web text that wraps: max 80 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/video@aria-label"
+msgid "Crayon takes on the Eraser King."
+msgstr "蜡笔魔法师迎战橡皮大王。"
+
+#. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery > figure > figcaption.
+#. Shown on the translated pages only (each language's own screenshots and clips).
+#. Web text that wraps: max 80 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/figcaption"
+msgid "Crayon takes on the Eraser King."
+msgstr "蜡笔魔法师迎战橡皮大王。"
+
+#. On the Doodle Wizards press kit page: a video's label (read by screen readers). Element: html > body > main > div.gallery > figure > video.
+#. Web text that wraps: max 140 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/video@aria-label"
+msgid "Overtime in the Art Studio. Everything shows up at once."
+msgstr "画室里的加时阶段。所有东西一起涌上来。"
+
+#. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery > figure > figcaption.
+#. Web text that wraps: max 140 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/figcaption"
+msgid "Overtime in the Art Studio. Everything shows up at once."
+msgstr "画室里的加时阶段。所有东西一起涌上来。"
+
+#. On the Doodle Wizards press kit page: a video's label (read by screen readers). Element: html > body > main > div.gallery > figure > video.
+#. Shown on the translated pages only (each language's own screenshots and clips).
+#. Web text that wraps: max 138 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/video@aria-label"
+msgid "Draw the Paint Splash, get a Perfect, splash the crowd."
+msgstr "画出颜料泼溅，拿到“完美！”，泼向怪物群。"
+
+#. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery > figure > figcaption.
+#. Shown on the translated pages only (each language's own screenshots and clips).
+#. Web text that wraps: max 138 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/figcaption"
+msgid "Draw the Paint Splash, get a Perfect, splash the crowd."
+msgstr "画出颜料泼溅，拿到“完美！”，泼向怪物群。"
+
+#. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2#art.
+#. Web text that wraps: max 50 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h2"
+msgid "Logo and capsule art"
+msgstr "标志和宣传图"
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery.art > figure.logo > a > img.
+#. Web text that wraps: max 223 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "Doodle Wizards logo: the title in chunky crayon letters with a purple wizard hat on the D"
+msgstr "涂鸦法师 Doodle Wizards 标志：用粗粗的蜡笔字母写成的英文标题，D 上戴着一顶紫色魔法师帽，下方写着中文名“涂鸦法师”"
+
+#. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery.art > figure.logo > figcaption.
+#. {w} × {h} is the logo's size in pixels.
+#. Web text that wraps: max 80 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/figcaption"
+msgid "Logo, transparent PNG, {w} × {h}"
+msgstr "标志，透明背景 PNG，{w} × {h}"
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery.art > figure > a > img.
+#. Web text that wraps: max 83 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "Doodle Wizards header capsule art"
+msgstr "涂鸦法师 Doodle Wizards 页眉宣传图"
+
+#. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery.art > figure > figcaption.
+#. Web text that wraps: max 63 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/figcaption"
+msgid "Header capsule, 920 × 430"
+msgstr "页眉宣传图，920 × 430"
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery.art > figure > a > img.
+#. Web text that wraps: max 78 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "Doodle Wizards main capsule art"
+msgstr "涂鸦法师 Doodle Wizards 主宣传图"
+
+#. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery.art > figure > figcaption.
+#. Web text that wraps: max 60 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/figcaption"
+msgid "Main capsule, 1232 × 706"
+msgstr "主宣传图，1232 × 706"
+
+#. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2#contact.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h2"
+msgid "Contact"
+msgstr "联系方式"
+
+#. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > p.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 255 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/p"
+msgid "Questions, interviews or an early look at the game? Email Ripple at <a>doodlewizardsgame@gmail.com</a>"
+msgstr "有问题、想约采访，或想提前看看游戏？请发邮件给 Ripple：<a>doodlewizardsgame@gmail.com</a>"
+
+#. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 30 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h2"
+msgid "Follow along"
+msgstr "关注我们"
+
+#. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > footer > p.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 98 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/p"
+msgid "Made in Godot by <a>RippleBitGames</a>."
+msgstr "由 <a>RippleBitGames</a> 使用 Godot 制作。"
+
+#. On the 404 page (a page that does not exist): the page title (browser tab).
+#. Web text that wraps: max 35 characters.
+#: ripplebitgames.com/404.html
+msgctxt "404/title"
+msgid "Page not found"
+msgstr "页面未找到"
+
+#. On the 404 page (a page that does not exist): the heading. Plain text, no tags.
+#. Web text that wraps: max 53 characters.
+#: ripplebitgames.com/404.html
+msgctxt "404/h1"
+msgid "This page got erased."
+msgstr "这一页被擦掉了。"
+
+#. On the 404 page (a page that does not exist): the line under it. Plain text, no tags.
+#. Web text that wraps: max 65 characters.
+#: ripplebitgames.com/404.html
+msgctxt "404/p"
+msgid "Nothing is drawn here yet."
+msgstr "这里还什么都没画。"
+
+#. On the 404 page (a page that does not exist): the link to the game page, under the game's name. Plain text, no tags.
+#. Web text that wraps: max 50 characters.
+#: ripplebitgames.com/404.html
+msgctxt "404/card"
+msgid "Go to the game page."
+msgstr "前往游戏页面。"
