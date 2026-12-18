@@ -807,7 +807,7 @@ msgstr "Ta część dotyczy tylko gry na Steam, razem z demem. Przy pierwszym ur
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
 msgid "You can change your answer at any time in Settings, under Accessibility. Switching it off stops both at once."
-msgstr ""
+msgstr "Swoją odpowiedź możesz zmienić w dowolnej chwili w Ustawieniach, w sekcji Ułatwienia dostępu. Wyłączenie tej opcji zatrzymuje oba naraz."
 
 #. On the Doodle Wizards privacy policy: a heading. Element: html > body > main > h3.
 #. Web text that wraps: max 30 characters.
