@@ -803,11 +803,11 @@ msgid "This part covers the game on Steam only, the demo included. The first tim
 msgstr "Этот раздел касается только игры в Steam, включая демоверсию. При первом запуске игра спрашивает, хотите ли вы делиться с нами данными об игре и отчётами о сбоях. Пока вы не ответите, ничего не отправляется, а если ответите «нет», не отправится ничего и потом."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 328 characters.
+#. Web text that wraps: max 273 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "You can change your answer at any time in Settings, under Accessibility, with Share play data. Switching it off stops both at once."
-msgstr "Ответ можно изменить в любой момент в настройках, в разделе «Специальные возможности», в пункте «Делиться данными об игре». Если выключить его, перестанет отправляться и то и другое."
+msgid "You can change your answer at any time in Settings, under Accessibility. Switching it off stops both at once."
+msgstr "Вы можете изменить свой ответ в любой момент в настройках, в разделе «Специальные возможности». Если выключить это, перестанут работать оба пункта сразу."
 
 #. On the Doodle Wizards privacy policy: a heading. Element: html > body > main > h3.
 #. Web text that wraps: max 30 characters.

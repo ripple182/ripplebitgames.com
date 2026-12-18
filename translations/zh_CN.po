@@ -803,11 +803,11 @@ msgid "This part covers the game on Steam only, the demo included. The first tim
 msgstr "这一部分只适用于 Steam 上的游戏，包括试玩版。游戏第一次启动时，会询问你是否愿意与我们分享游玩数据和崩溃报告。在你回答之前不会发送任何内容，选择不同意也不会发送任何内容。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 328 characters.
+#. Web text that wraps: max 273 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "You can change your answer at any time in Settings, under Accessibility, with Share play data. Switching it off stops both at once."
-msgstr "你可以随时在设置的“辅助功能”下，通过“分享游玩数据”更改选择。关闭它会同时停止发送这两类内容。"
+msgid "You can change your answer at any time in Settings, under Accessibility. Switching it off stops both at once."
+msgstr "你可以随时在“设置”的“辅助功能”中更改你的选择。关闭它会同时停止这两项。"
 
 #. On the Doodle Wizards privacy policy: a heading. Element: html > body > main > h3.
 #. Web text that wraps: max 30 characters.
