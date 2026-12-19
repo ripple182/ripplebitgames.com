@@ -654,11 +654,11 @@ msgid "Doodle Wizards privacy policy"
 msgstr "涂鸦法师 Doodle Wizards 隐私政策"
 
 #. On the Doodle Wizards privacy policy: the meta description (search results). Element: html > head > meta.
-#. Web text that wraps: max 275 characters.
+#. Web text that wraps: max 283 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/meta@description"
-msgid "Privacy policy for Doodle Wizards on Steam, Google Play and the App Store. The game collects no personal data."
-msgstr "涂鸦法师在 Steam、Google Play 和 App Store 上的隐私政策。游戏不收集任何个人数据。"
+msgid "Privacy policy for Doodle Wizards on Steam, Google Play and the App Store: what the game keeps, counts and sends."
+msgstr "涂鸦法师在 Steam、Google Play 和 App Store 上的隐私政策：游戏会保存、统计和发送什么。"
 
 #. On the Doodle Wizards privacy policy: the title of a link preview on social media. Element: html > head > meta.
 #. Web text that wraps: max 73 characters.
@@ -668,11 +668,11 @@ msgid "Doodle Wizards privacy policy"
 msgstr "涂鸦法师 Doodle Wizards 隐私政策"
 
 #. On the Doodle Wizards privacy policy: the text of a link preview on social media. Element: html > head > meta.
-#. Web text that wraps: max 88 characters.
+#. Web text that wraps: max 95 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/meta@og:description"
-msgid "The game collects no personal data."
-msgstr "游戏不收集任何个人数据。"
+msgid "What the game keeps, counts and sends."
+msgstr "游戏会保存、统计和发送什么。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.crumbs.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
@@ -700,8 +700,8 @@ msgstr "涂鸦法师 Doodle Wizards 隐私政策"
 #. Web text that wraps: max 70 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "Effective December 18, 2026."
-msgstr "自2026年12月18日起生效。"
+msgid "Effective December 19, 2026."
+msgstr "自2026年12月19日起生效。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 460 characters.
@@ -725,11 +725,11 @@ msgid "The game has no ads and no accounts, and it does not collect your name, e
 msgstr "游戏没有广告，也没有账号，不会收集你的姓名、电子邮件地址或任何其他联系方式。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 578 characters.
+#. Web text that wraps: max 950 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "On Steam the game asks you once whether it may send us anonymous play data and crash reports. If you say no, it sends us nothing. You can change your answer at any time in Settings. The phone game never asks and never sends either."
-msgstr "在 Steam 上，游戏会问你一次，是否允许向我们发送匿名的游玩数据和崩溃报告。如果你选择不允许，游戏不会向我们发送任何内容。你可以随时在设置中更改选择。手机版从不询问，也从不发送。"
+msgid "On Steam the game counts how it is played, such as how many runs are started and won, with Steam's own statistics feature. Steam keeps these counts with your Steam account. The game does not ask about this and has no switch for it. Crash reports are separate: the game asks before it sends any, and you can change your answer at any time in Settings. The phone game sends neither."
+msgstr "在 Steam 上，游戏会用 Steam 自带的统计功能，统计游戏的玩法，例如开始和通关了多少局。Steam 会把这些数据与你的 Steam 账号一起保存。游戏不会就此询问你，也没有关闭它的开关。崩溃报告则是另一回事：游戏会先询问你，才会发送，你也可以随时在设置中更改你的选择。手机版两者都不会发送。"
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 85 characters.
@@ -766,12 +766,33 @@ msgctxt "privacy/li"
 msgid "On a phone, whether you own the full-game unlock."
 msgstr "在手机上，还会保存你是否拥有完整版解锁。"
 
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 233 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "On Steam, any counts described under \"Play statistics on Steam\" that Steam has not taken yet."
+msgstr "在 Steam 上，“Steam 上的游戏统计”中所述、但 Steam 尚未收取的任何计数。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 288 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "On Steam, a note that says if the game closed properly last time, so that it knows when to ask about crash reports."
+msgstr "在 Steam 上，这是一条记录上次游戏是否正常关闭的备注，这样游戏就知道什么时候该询问崩溃报告的事。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 383 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "On Steam, the files of the crash report tool. They hold a random number for this installation, which is never sent, and how many reports were sent today."
+msgstr "在 Steam 上，这是崩溃报告工具的文件。里面有一个针对本次安装的随机数字（它不会被发送），以及今天已发送的报告数量。"
+
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 430 characters.
+#. Web text that wraps: max 625 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game sends none of them to us, even if you said yes to sharing."
-msgstr "在电脑上，游戏还可能在同一个文件夹里保存技术日志文件。这些文件只留在你的设备上。即使你同意了分享，游戏也不会把它们发送给我们。"
+msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game does not send these files to us. The one exception is a crash report, if you said yes to those: it is written there first and then sent."
+msgstr "在 PC 上，游戏还可以在同一个文件夹里保存一个技术日志文件。这些文件留在你的设备上。游戏不会把这些文件发送给我们。唯一的例外是崩溃报告，前提是你对崩溃报告选了同意：它会先写在那里，然后再发送。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
@@ -789,95 +810,89 @@ msgid "Your platform may back up app data, for example Steam Cloud, Google backu
 msgstr "你的平台可能会备份应用数据，例如 Steam 云存档、Google 备份或 iCloud。该备份由平台保管，适用平台自己的隐私政策。"
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
-#. Web text that wraps: max 85 characters.
+#. Web text that wraps: max 60 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/h2"
-msgid "What the game sends if you say yes"
-msgstr "选择同意后，游戏会发送什么"
+msgid "Play statistics on Steam"
+msgstr "Steam 上的游戏统计"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 578 characters.
+#. Web text that wraps: max 715 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "This part covers the game on Steam only, the demo included. The first time the game starts it asks whether you want to share play data and crash reports with us. Nothing is sent before you answer, and nothing is sent if you say no."
-msgstr "这一部分只适用于 Steam 上的游戏，包括试玩版。游戏第一次启动时，会询问你是否愿意与我们分享游玩数据和崩溃报告。在你回答之前不会发送任何内容，选择不同意也不会发送任何内容。"
+msgid "This part covers the game on Steam only, the demo included. While you play, the game adds to a set of counters and gives them to Steam. They are whole numbers, such as \"runs started: 6\". They tell us where players stop, what is too hard and which parts of the game are used. They count:"
+msgstr "这一部分只适用于 Steam 上的游戏，包括试玩版。游戏运行时，会累加一组计数，并交给 Steam。它们都是整数，例如“已开始的局数：6”。这些数字能告诉我们玩家在哪里停下、哪里太难，以及游戏的哪些部分被用到。它们统计："
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 185 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "Runs: how many you started, won or left, and how many reached each minute."
+msgstr "局数：你开始、通关或中途离开了多少局，以及有多少局撑到了每一分钟。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 393 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "What you do in a run: hops, doodles finished or left unfinished, spells cast and how well they were drawn, and spells you drew wrong or did not cast in time."
+msgstr "你在一局中的操作：跳跃、完成或未完成的涂鸦、施放的咒语及其绘制得有多好，以及你画错或没来得及施放的咒语。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 73 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "What kind of hit ended a run."
+msgstr "是哪种攻击结束了一局。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 263 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "What you play with: a Steam Deck, a keyboard and mouse, or a kind of controller, and how you draw spells."
+msgstr "你用什么来玩：Steam Deck、键盘和鼠标，或某种手柄，以及你如何绘制咒语。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 348 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "Which main menu buttons you press, and how often. In the demo also the Wishlist button, there, on the pause screen and at the end of a run."
+msgstr "你按了主菜单上的哪些按钮，以及按了多少次。在试玩版中，还包括愿望单按钮，以及在试玩版中暂停界面和一局结束时的该按钮。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 185 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "Which settings you change and what you set them to, the language included."
+msgstr "你更改了哪些设置、改成了什么，包括语言。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 273 characters.
+#. Web text that wraps: max 630 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "You can change your answer at any time in Settings, under Accessibility. Switching it off stops both at once."
-msgstr "你可以随时在“设置”的“辅助功能”中更改你的选择。关闭它会同时停止这两项。"
-
-#. On the Doodle Wizards privacy policy: a heading. Element: html > body > main > h3.
-#. Web text that wraps: max 30 characters.
-#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
-msgctxt "privacy/h3"
-msgid "Play data"
-msgstr "游玩数据"
+msgid "Steam keeps these counts with your Steam account and adds them up over all players. We look at the totals for all players. These counts hold no name, no text you typed, no location and no details of your device except the kind of controls listed above."
+msgstr "Steam 把这些计数和你的 Steam 账号一起保存，并把所有玩家的数据加总。我们看的是所有玩家的总数。这些计数不包含姓名、你输入的文字、位置，也不包含你设备的任何细节，只有上面列出的操控方式类型除外。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 543 characters.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 545 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "If you said yes, the game sends two small messages for each run: one when the run starts and one when it ends. They tell us where players fall and where they stop, so we can fix the hard and the dull parts. They hold:"
-msgstr "如果你选择了同意，游戏每局会发送两条小消息：一条在这一局开始时，一条在结束时。它们告诉我们玩家在哪里倒下、在哪里停下，让我们能修正太难和太无聊的部分。内容包括："
+msgid "The game does not ask before it counts, and there is no setting to turn it off. The game counts only if Steam was running when the game started. How Steam handles the counts is covered by <a>Valve's Privacy Policy</a>."
+msgstr "游戏在计数之前不会询问，也没有可以关闭计数的设置。只有游戏启动时 Steam 正在运行，游戏才会计数。Steam 如何处理这些计数，请见 <a>Valve 隐私政策</a>。"
 
-#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 160 characters.
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
+#. Web text that wraps: max 55 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
-msgctxt "privacy/li"
-msgid "The game's version, and whether it is the demo or the full game."
-msgstr "游戏的版本，以及它是试玩版还是完整版。"
-
-#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 75 characters.
-#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
-msgctxt "privacy/li"
-msgid "Whether it was your first run."
-msgstr "这是否是你的第一局。"
-
-#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 160 characters.
-#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
-msgctxt "privacy/li"
-msgid "How the run ended, how long it lasted and the level you reached."
-msgstr "这一局如何结束、持续了多久，以及你达到的等级。"
-
-#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 235 characters.
-#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
-msgctxt "privacy/li"
-msgid "What kind of hit ended the run, which monster was nearest, and whether the final boss arrived."
-msgstr "哪种攻击结束了这一局、离你最近的是哪只怪物，以及最终首领是否出现。"
-
-#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 175 characters.
-#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
-msgctxt "privacy/li"
-msgid "The upgrades you were offered at each level-up and the one you picked."
-msgstr "每次升级时提供给你的强化选项，以及你选择的那一个。"
-
-#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 273 characters.
-#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
-msgctxt "privacy/li"
-msgid "A random number made new for every run. It is never saved, so nothing links two runs to each other or to you."
-msgstr "每一局都会重新生成的随机数。它不会被保存，所以没有任何内容能把两局联系在一起，也无法联系到你。"
+msgctxt "privacy/h2"
+msgid "Crash reports on Steam"
+msgstr "Steam 上的崩溃报告"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 520 characters.
+#. Web text that wraps: max 878 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "Play data is stored for us by PostHog, in the United States. We have set PostHog to throw away the internet address a message arrives from, to work out no location from it, and to keep no profile of a person."
-msgstr "游玩数据由 PostHog 在美国为我们存储。我们已将 PostHog 设置为丢弃消息来源的网络地址，不据此推算任何位置，也不为任何人建立档案。"
-
-#. On the Doodle Wizards privacy policy: a heading. Element: html > body > main > h3.
-#. Web text that wraps: max 33 characters.
-#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
-msgctxt "privacy/h3"
-msgid "Crash reports"
-msgstr "崩溃报告"
+msgid "The game sends crash reports only if you say yes. If it did not close properly last time, it asks the next time it starts whether it may send them from then on. Once you have answered, it does not ask again. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Accessibility."
+msgstr "只有在你同意时，游戏才会发送崩溃报告。如果上一次游戏没有正常关闭，下次启动时它会询问，今后是否可以发送崩溃报告。你回答之后，它不会再问。如果你在早期版本中选择过同意或不同意，这个回答仍然有效。你可以随时在设置的辅助功能中更改你的选择。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 335 characters.
@@ -894,11 +909,25 @@ msgid "What went wrong and where in the game's code."
 msgstr "出了什么问题，以及问题出在游戏代码的哪个位置。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 455 characters.
+#. Web text that wraps: max 160 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "Technical details of your device: the operating system and its version, the graphics card and its driver, the processor, the memory and free disk space, and the size of your screens."
-msgstr "你设备的技术细节：操作系统及其版本、显卡及其驱动程序、处理器、内存和可用磁盘空间，以及屏幕的大小。"
+msgid "The game's version, and whether it is the demo or the full game."
+msgstr "游戏的版本，以及它是试玩版还是完整版。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 670 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "Technical details of your device: the operating system and its version, the graphics card and its driver, the processor, the memory and free disk space, and your screens (how many, their size and refresh rate). On a Steam Deck or a Linux PC also the version of Proton."
+msgstr "你设备的技术细节：操作系统及其版本、显卡及其驱动程序、处理器、内存和可用磁盘空间，以及你的屏幕（数量、尺寸和刷新率）。在 Steam Deck 或 Linux PC 上，还包括 Proton 的版本。"
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 348 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "The time the program was started, and two random numbers: one for that report and one for that start of the program. Neither is used again."
+msgstr "程序启动的时间，以及两个随机数：一个对应这份报告，一个对应程序的这次启动。这两个数都不会再次使用。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 265 characters.
@@ -928,27 +957,27 @@ msgctxt "privacy/p"
 msgid "Crash reports are stored for us by Sentry, in the United States. We have set Sentry not to store the internet address a report arrives from."
 msgstr "崩溃报告由 Sentry 在美国为我们存储。我们已将 Sentry 设置为不存储报告来源的网络地址。"
 
-#. On the Doodle Wizards privacy policy: a heading. Element: html > body > main > h3.
+#. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 45 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
-msgctxt "privacy/h3"
+msgctxt "privacy/h2"
 msgid "What we do with it"
 msgstr "我们如何使用这些数据"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
-#. Web text that wraps: max 663 characters.
+#. Web text that wraps: max 613 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "We use play data and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. PostHog and Sentry handle them only on our behalf: <a1>PostHog Privacy Policy</a1> and <a2>Sentry Privacy Policy</a2>."
-msgstr "我们只用游玩数据和崩溃报告来修复和改进游戏。我们不会出售它们，不会与任何其他人分享，也不会用于广告。PostHog 和 Sentry 只代表我们处理这些数据：<a1>PostHog 隐私政策</a1>和 <a2>Sentry 隐私政策</a2>。"
+msgid "We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry stores and handles the crash reports on our behalf: <a>Sentry Privacy Policy</a>."
+msgstr "我们只用游戏统计和崩溃报告来修复和改进游戏。我们不会出售它们，不会与任何其他人分享，也不会用于广告。Sentry 代表我们存储和处理崩溃报告：<a>Sentry 隐私政策</a>。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 525 characters.
+#. Web text that wraps: max 998 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "Play data is kept for up to one year and crash reports for up to 30 days. Neither holds your name or account, so we cannot tell which messages came from you. They are deleted automatically when that time is up."
-msgstr "游玩数据最多保存一年，崩溃报告最多保存 30 天。两者都不含你的姓名或账号，所以我们无法分辨哪些消息来自你。时间一到，它们会被自动删除。"
+msgid "Crash reports are kept for up to 30 days and then deleted automatically. They hold neither your name nor your account, so we cannot tell which came from you. Steam keeps the play statistics for as long as it keeps them with your account. Earlier versions of the game sent play data to PostHog if you said yes. This version does not, and what was sent before is deleted within one year of being sent."
+msgstr "崩溃报告最多保存 30 天，之后自动删除。它们不包含你的姓名或账号，所以我们无法得知哪一份来自你。Steam 会在与你的账号一起保存期间，持续保存这些游戏统计。早期版本的游戏在你同意时，会把游戏数据发送给 PostHog。这个版本不会再发送，而之前发送的数据会在发送后一年内删除。"
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 63 characters.
@@ -958,11 +987,11 @@ msgid "What the game does not do"
 msgstr "游戏不会做的事"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 213 characters.
+#. Web text that wraps: max 223 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "No play data and no crash reports unless you said yes on Steam, and never on a phone."
-msgstr "除非你在 Steam 上选择了同意，否则不会有游玩数据和崩溃报告，在手机上则永远没有。"
+msgid "No crash reports unless you said yes, and no play statistics or crash reports on a phone."
+msgstr "除非你同意，否则不会发送崩溃报告；在手机上，则不会发送游戏统计或崩溃报告。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 75 characters.
@@ -1030,11 +1059,11 @@ msgstr "Steam"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
-#. Web text that wraps: max 445 characters.
+#. Web text that wraps: max 613 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "On Steam the game starts Steam so the Steam overlay works. It does not read your Steam profile, friends or stats. What Steam collects is covered by <a>Valve's Privacy Policy</a>."
-msgstr "在 Steam 上，游戏会启动 Steam，以便 Steam 悬浮界面正常工作。游戏不会读取你的 Steam 个人资料、好友或统计数据。Steam 收集的信息适用 <a>Valve 隐私政策</a>。"
+msgid "On Steam the game starts Steam so the Steam overlay works and so it can keep the play statistics described above and read them back. It does not read your Steam profile or friends. What Steam collects is covered by <a>Valve's Privacy Policy</a>."
+msgstr "在 Steam 上，游戏会启动 Steam，这样 Steam 界面叠加层才能使用，游戏也才能保存上述游戏统计并读取回来。游戏不会读取你的 Steam 个人资料或好友。Steam 收集的内容，请见 <a>Valve 隐私政策</a>。"
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 30 characters.
@@ -1044,11 +1073,11 @@ msgid "Children"
 msgstr "儿童"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 568 characters.
+#. Web text that wraps: max 820 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "The game collects no name, account or contact details from anyone, including children under 13. The question about play data and crash reports is the same for every player, and the answer can be changed in Settings at any time."
-msgstr "游戏不会从任何人那里收集姓名、账号或联系方式，包括 13 岁以下的儿童。关于游玩数据和崩溃报告的询问对每位玩家都一样，而且随时可以在设置中更改答案。"
+msgid "The game collects no name or contact details from anyone, including children under 13. The play statistics are counted the same way for every player and are kept by Steam with the Steam account that is playing. The question about crash reports is the same for every player, and the answer can be changed in Settings at any time."
+msgstr "游戏不会向任何人收集姓名或联系方式，包括 13 岁以下的儿童。游戏统计对每位玩家的统计方式都相同，并由 Steam 与正在游戏的 Steam 账号一起保存。关于崩溃报告的询问对每位玩家都一样，你也可以随时在设置中更改答案。"
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 38 characters.
