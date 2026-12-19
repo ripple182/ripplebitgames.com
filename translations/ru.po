@@ -831,11 +831,11 @@ msgid "Runs: how many you started, won or left, and how many reached each minute
 msgstr "Забеги: сколько вы начали, выиграли или бросили и сколько дошли до каждой минуты."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 383 characters.
+#. Web text that wraps: max 393 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "What you do in a run: hops, doodles finished or left unfinished, spells cast and how well they were drawn, and spells you missed or did not cast in time."
-msgstr "Что вы делаете в забеге: прыжки, каракули, которые вы закончили или оставили незаконченными, сотворённые заклинания и насколько хорошо они нарисованы, а также заклинания, которые вы пропустили или не успели сотворить."
+msgid "What you do in a run: hops, doodles finished or left unfinished, spells cast and how well they were drawn, and spells you drew wrong or did not cast in time."
+msgstr "Что вы делаете в забеге: прыжки, каракули, которые вы дорисовали или оставили недорисованными, сколько заклинаний вы применили и насколько хорошо они были нарисованы, а также заклинания, которые вы нарисовали неверно или не успели применить."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 73 characters.
@@ -923,11 +923,11 @@ msgid "Technical details of your device: the operating system and its version, t
 msgstr "Технические сведения о вашем устройстве: операционная система и её версия, видеокарта и её драйвер, процессор, память и свободное место на диске, а также ваши экраны (сколько их, их размер и частота обновления). На Steam Deck или ПК с Linux также версия Proton."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 288 characters.
+#. Web text that wraps: max 348 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "When the game started, and two random numbers: one for that report and one for that session. Neither is used again."
-msgstr "Время запуска игры и два случайных числа: одно для этого отчёта и одно для этого сеанса. Ни одно из них не используется повторно."
+msgid "The time the program was started, and two random numbers: one for that report and one for that start of the program. Neither is used again."
+msgstr "Время запуска программы и два случайных числа: одно для этого отчёта, другое для этого запуска программы. Ни одно из них больше не используется."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 265 characters.
@@ -966,11 +966,11 @@ msgstr "Что мы с этим делаем"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
-#. Web text that wraps: max 663 characters.
+#. Web text that wraps: max 613 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry stores the crash reports for us and may use them only as we tell it to: <a>Sentry Privacy Policy</a>."
-msgstr "Мы используем статистику игры и отчёты о сбоях только для того, чтобы исправлять и улучшать игру. Мы не продаём их, не передаём никому другому и не используем для рекламы. Sentry хранит отчёты о сбоях для нас и может использовать их только так, как мы ему скажем: <a>Политика конфиденциальности Sentry</a>."
+msgid "We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry stores and handles the crash reports on our behalf: <a>Sentry Privacy Policy</a>."
+msgstr "Мы используем игровую статистику и отчёты о сбоях только для того, чтобы исправлять и улучшать игру. Мы не продаём их, не передаём никому другому и не используем для рекламы. Sentry хранит и обрабатывает отчёты о сбоях по нашему поручению: <a>Политика конфиденциальности Sentry</a>."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 998 characters.

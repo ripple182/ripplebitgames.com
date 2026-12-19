@@ -72,8 +72,8 @@
       <li>Suas configurações: idioma, volume, opções de tela e teclas de controle.</li>
       <li>No celular, se você tem o desbloqueio do jogo completo.</li>
       <li>Na Steam, as contagens descritas em "Estatísticas de jogo na Steam" que a Steam ainda não recebeu.</li>
-      <li>No Steam, uma nota que diz se o jogo fechou direito da última vez, para saber quando perguntar sobre os relatórios de falha.</li>
-      <li>No Steam, os arquivos da ferramenta de relatórios de falha. Eles guardam um número aleatório desta instalação, que nunca é enviado, e quantos relatórios foram enviados hoje.</li>
+      <li>Na Steam, uma anotação que diz se o jogo foi fechado corretamente da última vez, para saber quando perguntar sobre relatórios de falha.</li>
+      <li>Na Steam, os arquivos da ferramenta de relatórios de falha. Eles guardam um número aleatório desta instalação, que nunca é enviado, e quantos relatórios foram enviados hoje.</li>
     </ul>
     <p>No PC, o jogo também pode guardar um arquivo de registro técnico na mesma pasta. Esses arquivos ficam no seu dispositivo. O jogo não envia esses arquivos para nós. A única exceção é um relatório de falha, se você disse sim a eles: ele é gravado ali primeiro e depois enviado.</p>
     <p>Desinstalar o jogo no celular apaga esses arquivos. No Windows, eles ficam em <code>%APPDATA%\Doodle Wizards</code>, e você pode apagar essa pasta.</p>
@@ -83,14 +83,14 @@
     <p>Esta parte trata apenas do jogo na Steam, incluindo a demo. Enquanto você joga, o jogo soma a um conjunto de contadores e os entrega à Steam. São números inteiros, como "partidas iniciadas: 6". Eles nos mostram onde os jogadores param, o que é difícil demais e quais partes do jogo são usadas. Eles contam:</p>
     <ul class="features">
       <li>Partidas: quantas você iniciou, venceu ou abandonou, e quantas chegaram a cada minuto.</li>
-      <li>O que você faz em uma partida: saltos, rabiscos terminados ou deixados incompletos, feitiços lançados e o quão bem foram desenhados, e feitiços que você errou ou não lançou a tempo.</li>
+      <li>O que você faz em uma partida: pulos, rabiscos terminados ou deixados incompletos, feitiços lançados e quão bem foram desenhados, e feitiços que você desenhou errado ou não lançou a tempo.</li>
       <li>Que tipo de golpe encerrou uma partida.</li>
       <li>Com o que você joga: um Steam Deck, teclado e mouse ou um tipo de controle, e como você desenha os feitiços.</li>
       <li>Quais botões do menu principal você aperta e quantas vezes. Na demo, também o botão de Lista de desejos, ali, na tela de pausa e no fim de uma partida.</li>
       <li>Quais configurações você muda e para qual valor, incluindo o idioma.</li>
     </ul>
-    <p>O Steam guarda essas contagens junto com a sua conta Steam e as soma entre todos os jogadores. Nós olhamos os totais de todos os jogadores. Essas contagens não contêm nome, texto digitado, localização nem detalhes do seu dispositivo, exceto o tipo de controle listado acima.</p>
-    <p>O jogo não pergunta antes de contar, e não há opção para desativar. O jogo só conta se o Steam estava em execução quando o jogo foi iniciado. O modo como o Steam trata as contagens está descrito na <a href="https://store.steampowered.com/privacy_agreement/">Política de Privacidade da Valve</a>.</p>
+    <p>A Steam guarda essas contagens junto com a sua conta Steam e as soma para todos os jogadores. Nós vemos os totais de todos os jogadores. Essas contagens não contêm nome, texto digitado por você, localização nem detalhes do seu dispositivo, exceto o tipo de controle listado acima.</p>
+    <p>O jogo não pergunta antes de contar, e não existe uma configuração para desativar isso. O jogo conta somente se a Steam estava em execução quando o jogo foi iniciado. O modo como a Steam trata as contagens é descrito na <a href="https://store.steampowered.com/privacy_agreement/">Política de Privacidade da Valve</a>.</p>
 
     <h2>Relatórios de falha na Steam</h2>
     <p>O jogo envia relatórios de falha somente se você disser sim. Se ele não fechou direito da última vez, pergunta na próxima vez que iniciar se pode enviá-los daí em diante. Depois que você responder, ele não pergunta de novo. Se você disse sim ou não em uma versão anterior, essa resposta continua valendo. Você pode mudar sua resposta a qualquer momento em Configurações, em Acessibilidade.</p>
@@ -99,15 +99,15 @@
       <li>O que deu errado e em que parte do código do jogo.</li>
       <li>A versão do jogo e se é a demo ou o jogo completo.</li>
       <li>Detalhes técnicos do seu dispositivo: o sistema operacional e a versão dele, a placa de vídeo e o driver dela, o processador, a memória e o espaço livre em disco, e suas telas (quantas, o tamanho e a taxa de atualização). No Steam Deck ou em um PC com Linux, também a versão do Proton.</li>
-      <li>Quando o jogo começou, e dois números aleatórios: um para esse relatório e outro para essa sessão. Nenhum dos dois é usado de novo.</li>
+      <li>A hora em que o programa foi iniciado e dois números aleatórios: um para aquele relatório e outro para aquela inicialização do programa. Nenhum dos dois é usado de novo.</li>
       <li>Depois de uma falha, um pequeno instantâneo da memória do jogo naquele momento, que é o que nos permite achar o defeito.</li>
     </ul>
-    <p>Um relatório não contém nenhum nome seu nem do seu PC, nenhum nome ou ID do Steam, nenhum número de instalação, nenhum dado de save e nenhuma captura de tela. O jogo envia no máximo 10 relatórios por dia.</p>
+    <p>Um relatório não contém nome seu nem do seu PC, nome ou ID da Steam, número de instalação, dados de salvamento nem capturas de tela. O jogo envia no máximo 10 relatórios por dia.</p>
     <p>Um relatório pode incluir as pastas de onde o jogo e seus arquivos foram carregados, e uma pasta no seu PC pode ter o seu nome de usuário do Windows. O jogo remove nomes de usuário do texto que envia, e configuramos o Sentry para removê-los do resto do relatório antes de ele ser guardado.</p>
     <p>Os relatórios de falha são guardados para nós pelo Sentry, nos Estados Unidos. Configuramos o Sentry para não guardar o endereço de internet de onde vem o relatório.</p>
 
     <h2>O que fazemos com isso</h2>
-    <p>Usamos as estatísticas de jogo e os relatórios de falha somente para corrigir e melhorar o jogo. Não os vendemos, não os compartilhamos com mais ninguém nem os usamos para publicidade. A Sentry guarda os relatórios de falha para nós e só pode usá-los como mandarmos: <a href="https://sentry.io/privacy/">Política de Privacidade da Sentry</a>.</p>
+    <p>Usamos as estatísticas de jogo e os relatórios de falha somente para corrigir e melhorar o jogo. Não os vendemos, não os compartilhamos com mais ninguém nem os usamos para publicidade. A Sentry armazena e trata os relatórios de falha em nosso nome: <a href="https://sentry.io/privacy/">Política de Privacidade da Sentry</a>.</p>
     <p>Os relatórios de falha são mantidos por até 30 dias e depois apagados automaticamente. Eles não têm nem o seu nome nem a sua conta, então não sabemos quais vieram de você. A Steam guarda as estatísticas de jogo pelo tempo em que as mantiver junto com a sua conta. Versões anteriores do jogo enviavam dados de jogo para a PostHog se você dissesse sim. Esta versão não envia, e o que foi enviado antes é apagado até um ano depois do envio.</p>
 
     <h2>O que o jogo não faz</h2>

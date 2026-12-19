@@ -831,11 +831,11 @@ msgid "Runs: how many you started, won or left, and how many reached each minute
 msgstr "Turlar: kaç tane başlattığınız, kazandığınız veya yarıda bıraktığınız ve kaçının her dakikaya ulaştığı."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 383 characters.
+#. Web text that wraps: max 393 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "What you do in a run: hops, doodles finished or left unfinished, spells cast and how well they were drawn, and spells you missed or did not cast in time."
-msgstr "Bir turda yaptıklarınız: sıçramalar, bitirilen ya da yarım bırakılan karalamalar, yapılan büyüler ve ne kadar iyi çizildikleri, ayrıca kaçırdığınız ya da zamanında yapamadığınız büyüler."
+msgid "What you do in a run: hops, doodles finished or left unfinished, spells cast and how well they were drawn, and spells you drew wrong or did not cast in time."
+msgstr "Bir turda yaptıklarınız: zıplamalar, bitirilen ya da yarım bırakılan karalamalar, yapılan büyüler ve ne kadar iyi çizildikleri, ayrıca yanlış çizdiğiniz ya da zamanında yapmadığınız büyüler."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 73 characters.
@@ -923,11 +923,11 @@ msgid "Technical details of your device: the operating system and its version, t
 msgstr "Cihazınızın teknik ayrıntıları: işletim sistemi ve sürümü, ekran kartı ve sürücüsü, işlemci, bellek ve boş disk alanı, ayrıca ekranlarınız (kaç tane olduğu, boyutları ve yenileme hızı). Steam Deck'te ya da Linux bilgisayarda ayrıca Proton sürümü."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 288 characters.
+#. Web text that wraps: max 348 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "When the game started, and two random numbers: one for that report and one for that session. Neither is used again."
-msgstr "Oyunun ne zaman başladığı ve iki rastgele sayı: biri o rapor için, biri de o oturum için. İkisi de bir daha kullanılmaz."
+msgid "The time the program was started, and two random numbers: one for that report and one for that start of the program. Neither is used again."
+msgstr "Programın başlatıldığı zaman ve iki rastgele sayı: biri o rapor için, biri programın o açılışı için. İkisi de bir daha kullanılmaz."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 265 characters.
@@ -966,11 +966,11 @@ msgstr "Bunlarla ne yapıyoruz"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
-#. Web text that wraps: max 663 characters.
+#. Web text that wraps: max 613 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry stores the crash reports for us and may use them only as we tell it to: <a>Sentry Privacy Policy</a>."
-msgstr "Oyun istatistiklerini ve çökme raporlarını yalnızca oyunu düzeltmek ve geliştirmek için kullanırız. Onları satmayız, kimseyle paylaşmayız ve reklam için kullanmayız. Sentry çökme raporlarını bizim için saklar ve onları yalnızca bizim söylediğimiz şekilde kullanabilir: <a>Sentry Gizlilik Politikası</a>."
+msgid "We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry stores and handles the crash reports on our behalf: <a>Sentry Privacy Policy</a>."
+msgstr "Oyun istatistiklerini ve çökme raporlarını yalnızca oyunu düzeltmek ve geliştirmek için kullanırız. Onları satmayız, başkasıyla paylaşmayız ve reklam için kullanmayız. Çökme raporlarını bizim adımıza Sentry saklar ve işler: <a>Sentry Gizlilik Politikası</a>."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 998 characters.

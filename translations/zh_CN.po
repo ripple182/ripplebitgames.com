@@ -831,11 +831,11 @@ msgid "Runs: how many you started, won or left, and how many reached each minute
 msgstr "局数：你开始、通关或中途离开了多少局，以及有多少局撑到了每一分钟。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 383 characters.
+#. Web text that wraps: max 393 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "What you do in a run: hops, doodles finished or left unfinished, spells cast and how well they were drawn, and spells you missed or did not cast in time."
-msgstr "你在一局中的行为：跳跃、完成或未完成的涂鸦、施放的咒语以及咒语画得有多好，还有你画错的咒语或没来得及施放的咒语。"
+msgid "What you do in a run: hops, doodles finished or left unfinished, spells cast and how well they were drawn, and spells you drew wrong or did not cast in time."
+msgstr "你在一局中的操作：跳跃、完成或未完成的涂鸦、施放的咒语及其绘制得有多好，以及你画错或没来得及施放的咒语。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 73 characters.
@@ -892,7 +892,7 @@ msgstr "Steam 上的崩溃报告"
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
 msgid "The game sends crash reports only if you say yes. If it did not close properly last time, it asks the next time it starts whether it may send them from then on. Once you have answered, it does not ask again. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Accessibility."
-msgstr "只有你选择同意，游戏才会发送崩溃报告。如果上次游戏没有正常关闭，下次启动时它会询问，今后是否可以发送崩溃报告。你回答之后，它就不会再问。如果你在早期版本中选择过同意或不同意，那个回答仍然有效。你可以随时在设置的“Accessibility”中更改你的回答。"
+msgstr "只有在你同意时，游戏才会发送崩溃报告。如果上一次游戏没有正常关闭，下次启动时它会询问，今后是否可以发送崩溃报告。你回答之后，它不会再问。如果你在早期版本中选择过同意或不同意，这个回答仍然有效。你可以随时在设置的辅助功能中更改你的选择。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 335 characters.
@@ -923,11 +923,11 @@ msgid "Technical details of your device: the operating system and its version, t
 msgstr "你设备的技术细节：操作系统及其版本、显卡及其驱动程序、处理器、内存和可用磁盘空间，以及你的屏幕（数量、尺寸和刷新率）。在 Steam Deck 或 Linux PC 上，还包括 Proton 的版本。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 288 characters.
+#. Web text that wraps: max 348 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "When the game started, and two random numbers: one for that report and one for that session. Neither is used again."
-msgstr "游戏开始的时间,以及两个随机数:一个属于这份报告,一个属于这次会话。两者都不会再被使用。"
+msgid "The time the program was started, and two random numbers: one for that report and one for that start of the program. Neither is used again."
+msgstr "程序启动的时间，以及两个随机数：一个对应这份报告，一个对应程序的这次启动。这两个数都不会再次使用。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 265 characters.
@@ -966,11 +966,11 @@ msgstr "我们如何使用这些数据"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
-#. Web text that wraps: max 663 characters.
+#. Web text that wraps: max 613 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry stores the crash reports for us and may use them only as we tell it to: <a>Sentry Privacy Policy</a>."
-msgstr "我们使用游玩统计和崩溃报告只是为了修复和改进游戏。我们不会出售它们，不会与其他任何人共享，也不会用于广告。Sentry 为我们存储崩溃报告，并且只能按我们的指示使用它们：<a>Sentry 隐私政策</a>。"
+msgid "We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry stores and handles the crash reports on our behalf: <a>Sentry Privacy Policy</a>."
+msgstr "我们只用游戏统计和崩溃报告来修复和改进游戏。我们不会出售它们，不会与任何其他人分享，也不会用于广告。Sentry 代表我们存储和处理崩溃报告：<a>Sentry 隐私政策</a>。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 998 characters.
