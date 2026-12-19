@@ -774,18 +774,25 @@ msgid "On Steam, any counts described under \"Play statistics on Steam\" that St
 msgstr "Sur Steam, les compteurs décrits dans « Statistiques de jeu sur Steam » que Steam n'a pas encore pris."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 258 characters.
+#. Web text that wraps: max 288 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "A note of whether the game closed properly last time, so that it knows when to ask about crash reports."
-msgstr "Une note indiquant si le jeu s'est bien fermé la dernière fois, pour savoir quand poser la question sur les rapports de plantage."
+msgid "On Steam, a note that says if the game closed properly last time, so that it knows when to ask about crash reports."
+msgstr "Sur Steam, une note qui indique si le jeu s'est bien fermé la dernière fois, afin de savoir quand poser la question sur les rapports de plantage."
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 383 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "On Steam, the files of the crash report tool. They hold a random number for this installation, which is never sent, and how many reports were sent today."
+msgstr "Sur Steam, les fichiers de l'outil de rapports de plantage. Ils contiennent un nombre aléatoire propre à cette installation, qui n'est jamais envoyé, et le nombre de rapports envoyés aujourd'hui."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 388 characters.
+#. Web text that wraps: max 625 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game sends none of the files themselves to us."
-msgstr "Sur PC, le jeu peut aussi garder un fichier journal technique dans le même dossier. Ces fichiers restent sur votre appareil. Le jeu ne nous envoie aucun de ces fichiers."
+msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game does not send these files to us. The one exception is a crash report, if you said yes to those: it is written there first and then sent."
+msgstr "Sur PC, le jeu peut aussi garder un fichier journal technique dans le même dossier. Ces fichiers restent sur votre appareil. Le jeu ne nous envoie pas ces fichiers. La seule exception est un rapport de plantage, si vous avez accepté d'en envoyer : il y est d'abord écrit, puis envoyé."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
@@ -824,11 +831,11 @@ msgid "Runs: how many you started, won or left, and how many reached each minute
 msgstr "Les parties : combien vous en avez lancé, gagné ou quitté, et combien ont atteint chaque minute."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 250 characters.
+#. Web text that wraps: max 383 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "What you do in a run: hops, doodles finished or left unfinished, and spells cast, missed or run out."
-msgstr "Ce que vous faites pendant une partie : les sauts, les gribouillis terminés ou laissés inachevés, et les sorts lancés, ratés ou épuisés."
+msgid "What you do in a run: hops, doodles finished or left unfinished, spells cast and how well they were drawn, and spells you missed or did not cast in time."
+msgstr "Ce que vous faites pendant une partie : les sauts, les gribouillis terminés ou laissés inachevés, les sorts lancés et la qualité de leur tracé, ainsi que les sorts que vous avez ratés ou que vous n'avez pas lancés à temps."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 73 characters.
@@ -845,11 +852,11 @@ msgid "What you play with: a Steam Deck, a keyboard and mouse, or a kind of cont
 msgstr "Avec quoi vous jouez : une Steam Deck, un clavier et une souris, ou un type de manette, et la façon dont vous dessinez les sorts."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 198 characters.
+#. Web text that wraps: max 348 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "Which main menu buttons you press, and how often, the Wishlist button included."
-msgstr "Les boutons du menu principal sur lesquels vous appuyez, et combien de fois, y compris le bouton Liste de souhaits."
+msgid "Which main menu buttons you press, and how often. In the demo also the Wishlist button, there, on the pause screen and at the end of a run."
+msgstr "Les boutons du menu principal que vous utilisez, et combien de fois. Dans la démo, aussi le bouton Liste de souhaits, à cet endroit, sur l'écran de pause et à la fin d'une partie."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 185 characters.
@@ -859,19 +866,19 @@ msgid "Which settings you change and what you set them to, the language included
 msgstr "Les paramètres que vous modifiez et leur valeur, y compris la langue."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 610 characters.
+#. Web text that wraps: max 630 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "Steam keeps these counts with your Steam account and adds them up over all players. We use the totals for all players. The game gives Steam no name, no text you typed, no location and no details of your device beyond the kind of controls above."
-msgstr "Steam conserve ces compteurs avec votre compte Steam et les additionne pour tous les joueurs. Nous utilisons les totaux de tous les joueurs. Le jeu ne transmet à Steam ni nom, ni texte saisi, ni position, ni détail sur votre appareil en dehors du type de commandes indiqué plus haut."
+msgid "Steam keeps these counts with your Steam account and adds them up over all players. We look at the totals for all players. These counts hold no name, no text you typed, no location and no details of your device except the kind of controls listed above."
+msgstr "Steam conserve ces compteurs avec votre compte Steam et les additionne pour tous les joueurs. Nous consultons les totaux de tous les joueurs. Ces compteurs ne contiennent aucun nom, aucun texte que vous avez saisi, aucune position et aucun détail sur votre appareil, à part le type de commandes indiqué plus haut."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
-#. Web text that wraps: max 515 characters.
+#. Web text that wraps: max 545 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "The game does not ask before it counts, and there is no setting to turn it off. The game only counts while it is connected to Steam. How Steam handles the counts is covered by <a>Valve's Privacy Policy</a>."
-msgstr "Le jeu ne demande pas avant de compter, et aucun paramètre ne permet de le désactiver. Le jeu ne compte que lorsqu'il est connecté à Steam. La façon dont Steam traite ces compteurs est décrite dans la <a>politique de confidentialité de Valve</a>."
+msgid "The game does not ask before it counts, and there is no setting to turn it off. The game counts only if Steam was running when the game started. How Steam handles the counts is covered by <a>Valve's Privacy Policy</a>."
+msgstr "Le jeu ne demande pas avant de compter, et aucun réglage ne permet de le désactiver. Le jeu ne compte que si Steam était lancé au démarrage du jeu. La façon dont Steam traite ces compteurs est décrite dans la <a>politique de confidentialité de Valve</a>."
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 55 characters.
@@ -881,11 +888,11 @@ msgid "Crash reports on Steam"
 msgstr "Rapports de plantage sur Steam"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 778 characters.
+#. Web text that wraps: max 878 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "The game sends crash reports only if you say yes. If it did not close properly last time, it asks once, the next time it starts, whether it may send them from then on. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Accessibility."
-msgstr "Le jeu n'envoie de rapports de plantage que si vous dites oui. S'il ne s'est pas fermé correctement la dernière fois, il demande une seule fois, au démarrage suivant, s'il peut en envoyer à partir de maintenant. Si vous avez répondu oui ou non dans une version précédente, cette réponse compte toujours. Vous pouvez changer votre réponse à tout moment dans les Paramètres, sous Accessibilité."
+msgid "The game sends crash reports only if you say yes. If it did not close properly last time, it asks the next time it starts whether it may send them from then on. Once you have answered, it does not ask again. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Accessibility."
+msgstr "Le jeu n'envoie des rapports de plantage que si vous dites oui. S'il ne s'est pas bien fermé la dernière fois, il demande au prochain démarrage s'il peut en envoyer à partir de maintenant. Une fois que vous avez répondu, il ne redemande pas. Si vous avez dit oui ou non dans une version précédente, cette réponse reste valable. Vous pouvez changer votre réponse à tout moment dans les Réglages, sous Accessibilité."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 335 characters.
@@ -909,11 +916,18 @@ msgid "The game's version, and whether it is the demo or the full game."
 msgstr "La version du jeu, et s'il s'agit de la démo ou du jeu complet."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 455 characters.
+#. Web text that wraps: max 670 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "Technical details of your device: the operating system and its version, the graphics card and its driver, the processor, the memory and free disk space, and the size of your screens."
-msgstr "Des détails techniques sur votre appareil : le système d'exploitation et sa version, la carte graphique et son pilote, le processeur, la mémoire et l'espace disque libre, et la taille de vos écrans."
+msgid "Technical details of your device: the operating system and its version, the graphics card and its driver, the processor, the memory and free disk space, and your screens (how many, their size and refresh rate). On a Steam Deck or a Linux PC also the version of Proton."
+msgstr "Les détails techniques de votre appareil : le système d'exploitation et sa version, la carte graphique et son pilote, le processeur, la mémoire et l'espace disque libre, ainsi que vos écrans (leur nombre, leur taille et leur fréquence de rafraîchissement). Sur un Steam Deck ou un PC Linux, aussi la version de Proton."
+
+#. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 288 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/li"
+msgid "When the game started, and two random numbers: one for that report and one for that session. Neither is used again."
+msgstr "Le moment où le jeu a démarré, et deux nombres aléatoires : un pour ce rapport et un pour cette session. Aucun des deux n'est réutilisé."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 265 characters.
@@ -952,11 +966,11 @@ msgstr "Ce que nous en faisons"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
-#. Web text that wraps: max 588 characters.
+#. Web text that wraps: max 663 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry handles crash reports only on our behalf: <a>Sentry Privacy Policy</a>."
-msgstr "Nous utilisons les statistiques de jeu et les rapports de plantage uniquement pour corriger et améliorer le jeu. Nous ne les vendons pas, ne les partageons avec personne d'autre et ne les utilisons pas pour la publicité. Sentry traite uniquement les rapports de plantage pour notre compte : <a>politique de confidentialité de Sentry</a>."
+msgid "We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry stores the crash reports for us and may use them only as we tell it to: <a>Sentry Privacy Policy</a>."
+msgstr "Nous utilisons les statistiques de jeu et les rapports de plantage uniquement pour corriger et améliorer le jeu. Nous ne les vendons pas, ne les partageons avec personne d'autre et ne les utilisons pas pour la publicité. Sentry stocke les rapports de plantage pour nous et ne peut les utiliser que selon nos instructions : <a>politique de confidentialité de Sentry</a>."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 998 characters.

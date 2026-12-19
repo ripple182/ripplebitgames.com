@@ -72,9 +72,10 @@
       <li>Ayarlarınız: dil, ses düzeyi, ekran seçenekleri ve tuş atamaları.</li>
       <li>Telefonda, tam oyunun kilidini açıp açmadığınız.</li>
       <li>Steam'de, "Steam'de oyun istatistikleri" başlığı altında anlatılan ve Steam'in henüz almadığı sayılar.</li>
-      <li>Oyunun geçen sefer düzgün kapanıp kapanmadığına dair bir not. Böylece çökme raporları hakkında ne zaman soracağını bilir.</li>
+      <li>Steam'de, oyunun geçen sefer düzgün kapanıp kapanmadığını belirten bir not. Oyun, çökme raporlarını ne zaman soracağını böyle bilir.</li>
+      <li>Steam'de, çökme raporu aracının dosyaları. Bu dosyalar bu kuruluma ait rastgele bir sayıyı (bu sayı hiçbir zaman gönderilmez) ve bugün kaç rapor gönderildiğini tutar.</li>
     </ul>
-    <p>Bilgisayarda oyun, aynı klasörde teknik bir günlük dosyası da tutabilir. Bu dosyalar cihazınızda kalır. Oyun dosyaların hiçbirini bize göndermez.</p>
+    <p>Bilgisayarda oyun aynı klasörde teknik bir günlük dosyası da tutabilir. Bu dosyalar cihazınızda kalır. Oyun bu dosyaları bize göndermez. Tek istisna çökme raporudur, buna evet dediyseniz: önce oraya yazılır, sonra gönderilir.</p>
     <p>Oyunu telefondan kaldırmak bu dosyaları siler. Windows'ta <code>%APPDATA%\Doodle Wizards</code> klasöründedirler ve bu klasörü silebilirsiniz.</p>
     <p>Platformunuz uygulama verilerini yedekleyebilir, örneğin Steam Cloud, Google yedekleme veya iCloud. Bu kopyayı platform kendi gizlilik politikası uyarınca saklar.</p>
 
@@ -82,22 +83,23 @@
     <p>Bu bölüm yalnızca Steam'deki oyunu kapsar, demo dahil. Siz oynarken oyun bir dizi sayacı artırır ve bunları Steam'e verir. Bunlar, "başlatılan tur: 6" gibi tam sayılardır. Oyuncuların nerede bıraktığını, nelerin çok zor olduğunu ve oyunun hangi bölümlerinin kullanıldığını bize gösterirler. Şunları sayarlar:</p>
     <ul class="features">
       <li>Turlar: kaç tane başlattığınız, kazandığınız veya yarıda bıraktığınız ve kaçının her dakikaya ulaştığı.</li>
-      <li>Bir turda yaptıklarınız: zıplamalar, bitirilen ya da yarım bırakılan karalamalar ve kullanılan, ıskalanan ya da bitmiş büyüler.</li>
+      <li>Bir turda yaptıklarınız: sıçramalar, bitirilen ya da yarım bırakılan karalamalar, yapılan büyüler ve ne kadar iyi çizildikleri, ayrıca kaçırdığınız ya da zamanında yapamadığınız büyüler.</li>
       <li>Turu ne tür bir vuruşun bitirdiği.</li>
       <li>Neyle oynadığınız: Steam Deck, klavye ve fare ya da bir tür kontrolcü ve büyüleri nasıl çizdiğiniz.</li>
-      <li>Ana menüde hangi düğmelere ve kaç kez bastığınız, İstek Listesi düğmesi dahil.</li>
+      <li>Ana menüde hangi düğmelere bastığınız ve ne sıklıkla bastığınız. Demo'da ayrıca İstek Listesi düğmesi: orada, duraklatma ekranında ve bir turun sonunda.</li>
       <li>Hangi ayarları değiştirdiğiniz ve neye ayarladığınız, dil dahil.</li>
     </ul>
-    <p>Steam bu sayıları Steam hesabınızla birlikte saklar ve tüm oyuncular üzerinden toplar. Biz tüm oyuncuların toplamlarını kullanırız. Oyun Steam'e isim, yazdığınız metin, konum ya da yukarıdaki kontrol türü dışında cihazınıza dair hiçbir ayrıntı vermez.</p>
-    <p>Oyun saymadan önce sormaz ve bunu kapatan bir ayar yoktur. Oyun yalnızca Steam'e bağlıyken sayar. Steam'in bu sayıları nasıl işlediği <a href="https://store.steampowered.com/privacy_agreement/">Valve Gizlilik Politikası</a> kapsamındadır.</p>
+    <p>Steam bu sayıları Steam hesabınızla birlikte tutar ve tüm oyuncular üzerinden toplar. Biz tüm oyuncuların toplamlarına bakarız. Bu sayılarda ad, yazdığınız metin, konum ve yukarıda sayılan kontrol türü dışında cihazınıza dair hiçbir ayrıntı yoktur.</p>
+    <p>Oyun saymadan önce sormaz ve bunu kapatan bir ayar yoktur. Oyun yalnızca oyun açıldığında Steam çalışıyorsa sayar. Steam'in bu sayıları nasıl işlediği <a href="https://store.steampowered.com/privacy_agreement/">Valve Gizlilik Politikası</a> kapsamındadır.</p>
 
     <h2>Steam'de çökme raporları</h2>
-    <p>Oyun çökme raporlarını yalnızca evet derseniz gönderir. Geçen sefer düzgün kapanmadıysa, bir sonraki açılışta bir kez, bundan sonra bunları gönderip gönderemeyeceğini sorar. Önceki bir sürümde evet ya da hayır dediyseniz, bu yanıt geçerli kalır. Yanıtınızı istediğiniz zaman Ayarlar'da, Erişilebilirlik altından değiştirebilirsiniz.</p>
+    <p>Oyun çökme raporlarını yalnızca evet derseniz gönderir. Geçen sefer düzgün kapanmadıysa, bir sonraki açılışta bundan sonra gönderip gönderemeyeceğini sorar. Cevap verdikten sonra bir daha sormaz. Önceki bir sürümde evet ya da hayır dediyseniz, bu cevap geçerlidir. Cevabınızı istediğiniz zaman Ayarlar'da, Erişim altında değiştirebilirsiniz.</p>
     <p>Evet derseniz ve oyun çökerse ya da bir iç hata alırsa, hatayı bulup düzeltebilmemiz için bize bir rapor gönderir. Bir rapor şunları içerir:</p>
     <ul class="features">
       <li>Neyin ters gittiği ve oyunun kodunda nerede olduğu.</li>
       <li>Oyunun sürümü ve demo mu yoksa tam oyun mu olduğu.</li>
-      <li>Cihazınızın teknik ayrıntıları: işletim sistemi ve sürümü, ekran kartı ve sürücüsü, işlemci, bellek ve boş disk alanı, bir de ekranlarınızın boyutu.</li>
+      <li>Cihazınızın teknik ayrıntıları: işletim sistemi ve sürümü, ekran kartı ve sürücüsü, işlemci, bellek ve boş disk alanı, ayrıca ekranlarınız (kaç tane olduğu, boyutları ve yenileme hızı). Steam Deck'te ya da Linux bilgisayarda ayrıca Proton sürümü.</li>
+      <li>Oyunun ne zaman başladığı ve iki rastgele sayı: biri o rapor için, biri de o oturum için. İkisi de bir daha kullanılmaz.</li>
       <li>Çökmeden sonra, oyunun belleğinin o andaki küçük bir görüntüsü. Hatayı bulmamızı sağlayan şey budur.</li>
     </ul>
     <p>Rapor, sizin ya da bilgisayarınızın adını, Steam adını veya kimliğini, kurulum numarasını, kayıt verisini ve ekran görüntüsünü içermez. Oyun günde en fazla 10 rapor gönderir.</p>
@@ -105,7 +107,7 @@
     <p>Çökme raporları bizim adımıza Amerika Birleşik Devletleri'nde Sentry'de saklanır. Sentry'yi, raporun geldiği internet adresini saklamayacak şekilde ayarladık.</p>
 
     <h2>Bunlarla ne yapıyoruz</h2>
-    <p>Oyun istatistiklerini ve çökme raporlarını yalnızca oyunu düzeltmek ve geliştirmek için kullanırız. Bunları satmayız, başkalarıyla paylaşmayız ve reklam için kullanmayız. Sentry yalnızca çökme raporlarını bizim adımıza işler: <a href="https://sentry.io/privacy/">Sentry Gizlilik Politikası</a>.</p>
+    <p>Oyun istatistiklerini ve çökme raporlarını yalnızca oyunu düzeltmek ve geliştirmek için kullanırız. Onları satmayız, kimseyle paylaşmayız ve reklam için kullanmayız. Sentry çökme raporlarını bizim için saklar ve onları yalnızca bizim söylediğimiz şekilde kullanabilir: <a href="https://sentry.io/privacy/">Sentry Gizlilik Politikası</a>.</p>
     <p>Çökme raporları en fazla 30 gün saklanır, sonra otomatik olarak silinir. Adınızı da hesabınızı da içermezler, bu yüzden hangisinin sizden geldiğini söyleyemeyiz. Steam, oyun istatistiklerini hesabınızla sakladığı sürece saklar. Oyunun önceki sürümleri, evet dediyseniz oyun verilerini PostHog'a gönderiyordu. Bu sürüm göndermez ve daha önce gönderilenler, gönderildikten sonra bir yıl içinde silinir.</p>
 
     <h2>Oyunun yapmadıkları</h2>

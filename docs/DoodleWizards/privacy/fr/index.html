@@ -72,9 +72,10 @@
       <li>Vos réglages : langue, volume, options d'affichage et commandes.</li>
       <li>Sur téléphone, si vous possédez le déblocage du jeu complet.</li>
       <li>Sur Steam, les compteurs décrits dans « Statistiques de jeu sur Steam » que Steam n'a pas encore pris.</li>
-      <li>Une note indiquant si le jeu s'est bien fermé la dernière fois, pour savoir quand poser la question sur les rapports de plantage.</li>
+      <li>Sur Steam, une note qui indique si le jeu s'est bien fermé la dernière fois, afin de savoir quand poser la question sur les rapports de plantage.</li>
+      <li>Sur Steam, les fichiers de l'outil de rapports de plantage. Ils contiennent un nombre aléatoire propre à cette installation, qui n'est jamais envoyé, et le nombre de rapports envoyés aujourd'hui.</li>
     </ul>
-    <p>Sur PC, le jeu peut aussi garder un fichier journal technique dans le même dossier. Ces fichiers restent sur votre appareil. Le jeu ne nous envoie aucun de ces fichiers.</p>
+    <p>Sur PC, le jeu peut aussi garder un fichier journal technique dans le même dossier. Ces fichiers restent sur votre appareil. Le jeu ne nous envoie pas ces fichiers. La seule exception est un rapport de plantage, si vous avez accepté d'en envoyer : il y est d'abord écrit, puis envoyé.</p>
     <p>Désinstaller le jeu sur un téléphone les supprime. Sous Windows, ils se trouvent dans <code>%APPDATA%\Doodle Wizards</code>, et vous pouvez supprimer ce dossier.</p>
     <p>Votre plateforme peut sauvegarder les données de l'application, par exemple Steam Cloud, la sauvegarde Google ou iCloud. Cette copie est conservée par la plateforme, selon sa propre politique de confidentialité.</p>
 
@@ -82,22 +83,23 @@
     <p>Cette partie concerne uniquement le jeu sur Steam, démo comprise. Pendant que vous jouez, le jeu augmente une série de compteurs et les transmet à Steam. Ce sont des nombres entiers, comme « parties lancées : 6 ». Ils nous montrent où les joueurs s'arrêtent, ce qui est trop difficile et quelles parties du jeu sont utilisées. Ils comptent :</p>
     <ul class="features">
       <li>Les parties : combien vous en avez lancé, gagné ou quitté, et combien ont atteint chaque minute.</li>
-      <li>Ce que vous faites pendant une partie : les sauts, les gribouillis terminés ou laissés inachevés, et les sorts lancés, ratés ou épuisés.</li>
+      <li>Ce que vous faites pendant une partie : les sauts, les gribouillis terminés ou laissés inachevés, les sorts lancés et la qualité de leur tracé, ainsi que les sorts que vous avez ratés ou que vous n'avez pas lancés à temps.</li>
       <li>Le type de coup qui a mis fin à une partie.</li>
       <li>Avec quoi vous jouez : une Steam Deck, un clavier et une souris, ou un type de manette, et la façon dont vous dessinez les sorts.</li>
-      <li>Les boutons du menu principal sur lesquels vous appuyez, et combien de fois, y compris le bouton Liste de souhaits.</li>
+      <li>Les boutons du menu principal que vous utilisez, et combien de fois. Dans la démo, aussi le bouton Liste de souhaits, à cet endroit, sur l'écran de pause et à la fin d'une partie.</li>
       <li>Les paramètres que vous modifiez et leur valeur, y compris la langue.</li>
     </ul>
-    <p>Steam conserve ces compteurs avec votre compte Steam et les additionne pour tous les joueurs. Nous utilisons les totaux de tous les joueurs. Le jeu ne transmet à Steam ni nom, ni texte saisi, ni position, ni détail sur votre appareil en dehors du type de commandes indiqué plus haut.</p>
-    <p>Le jeu ne demande pas avant de compter, et aucun paramètre ne permet de le désactiver. Le jeu ne compte que lorsqu'il est connecté à Steam. La façon dont Steam traite ces compteurs est décrite dans la <a href="https://store.steampowered.com/privacy_agreement/">politique de confidentialité de Valve</a>.</p>
+    <p>Steam conserve ces compteurs avec votre compte Steam et les additionne pour tous les joueurs. Nous consultons les totaux de tous les joueurs. Ces compteurs ne contiennent aucun nom, aucun texte que vous avez saisi, aucune position et aucun détail sur votre appareil, à part le type de commandes indiqué plus haut.</p>
+    <p>Le jeu ne demande pas avant de compter, et aucun réglage ne permet de le désactiver. Le jeu ne compte que si Steam était lancé au démarrage du jeu. La façon dont Steam traite ces compteurs est décrite dans la <a href="https://store.steampowered.com/privacy_agreement/">politique de confidentialité de Valve</a>.</p>
 
     <h2>Rapports de plantage sur Steam</h2>
-    <p>Le jeu n'envoie de rapports de plantage que si vous dites oui. S'il ne s'est pas fermé correctement la dernière fois, il demande une seule fois, au démarrage suivant, s'il peut en envoyer à partir de maintenant. Si vous avez répondu oui ou non dans une version précédente, cette réponse compte toujours. Vous pouvez changer votre réponse à tout moment dans les Paramètres, sous Accessibilité.</p>
+    <p>Le jeu n'envoie des rapports de plantage que si vous dites oui. S'il ne s'est pas bien fermé la dernière fois, il demande au prochain démarrage s'il peut en envoyer à partir de maintenant. Une fois que vous avez répondu, il ne redemande pas. Si vous avez dit oui ou non dans une version précédente, cette réponse reste valable. Vous pouvez changer votre réponse à tout moment dans les Réglages, sous Accessibilité.</p>
     <p>Si vous avez accepté et que le jeu plante ou rencontre une erreur interne, il nous envoie un rapport pour que nous puissions trouver et corriger le défaut. Un rapport contient :</p>
     <ul class="features">
       <li>Ce qui s'est mal passé et à quel endroit du code du jeu.</li>
       <li>La version du jeu, et s'il s'agit de la démo ou du jeu complet.</li>
-      <li>Des détails techniques sur votre appareil : le système d'exploitation et sa version, la carte graphique et son pilote, le processeur, la mémoire et l'espace disque libre, et la taille de vos écrans.</li>
+      <li>Les détails techniques de votre appareil : le système d'exploitation et sa version, la carte graphique et son pilote, le processeur, la mémoire et l'espace disque libre, ainsi que vos écrans (leur nombre, leur taille et leur fréquence de rafraîchissement). Sur un Steam Deck ou un PC Linux, aussi la version de Proton.</li>
+      <li>Le moment où le jeu a démarré, et deux nombres aléatoires : un pour ce rapport et un pour cette session. Aucun des deux n'est réutilisé.</li>
       <li>Après un plantage, un petit instantané de la mémoire du jeu à ce moment-là, ce qui nous permet de trouver le défaut.</li>
     </ul>
     <p>Un rapport ne contient ni nom pour vous ou votre PC, ni nom ou identifiant Steam, ni numéro d'installation, ni données de sauvegarde, ni captures d'écran. Le jeu envoie au plus 10 rapports par jour.</p>
@@ -105,7 +107,7 @@
     <p>Les rapports de plantage sont stockés pour nous par Sentry, aux États-Unis. Nous avons réglé Sentry pour qu'il ne stocke pas l'adresse internet d'où vient un rapport.</p>
 
     <h2>Ce que nous en faisons</h2>
-    <p>Nous utilisons les statistiques de jeu et les rapports de plantage uniquement pour corriger et améliorer le jeu. Nous ne les vendons pas, ne les partageons avec personne d'autre et ne les utilisons pas pour la publicité. Sentry traite uniquement les rapports de plantage pour notre compte : <a href="https://sentry.io/privacy/">politique de confidentialité de Sentry</a>.</p>
+    <p>Nous utilisons les statistiques de jeu et les rapports de plantage uniquement pour corriger et améliorer le jeu. Nous ne les vendons pas, ne les partageons avec personne d'autre et ne les utilisons pas pour la publicité. Sentry stocke les rapports de plantage pour nous et ne peut les utiliser que selon nos instructions : <a href="https://sentry.io/privacy/">politique de confidentialité de Sentry</a>.</p>
     <p>Les rapports de plantage sont conservés jusqu'à 30 jours, puis supprimés automatiquement. Ils ne contiennent ni votre nom ni votre compte, donc nous ne pouvons pas savoir lesquels viennent de vous. Steam conserve les statistiques de jeu aussi longtemps qu'il les garde avec votre compte. Les versions précédentes du jeu envoyaient des données de jeu à PostHog si vous disiez oui. Cette version ne le fait pas, et ce qui a été envoyé avant est supprimé dans l'année qui suit son envoi.</p>
 
     <h2>Ce que le jeu ne fait pas</h2>

@@ -72,9 +72,10 @@
       <li>Your settings: language, volume, display options and control bindings.</li>
       <li>On a phone, whether you own the full-game unlock.</li>
       <li>On Steam, any counts described under "Play statistics on Steam" that Steam has not taken yet.</li>
-      <li>A note of whether the game closed properly last time, so that it knows when to ask about crash reports.</li>
+      <li>On Steam, a note that says if the game closed properly last time, so that it knows when to ask about crash reports.</li>
+      <li>On Steam, the files of the crash report tool. They hold a random number for this installation, which is never sent, and how many reports were sent today.</li>
     </ul>
-    <p>On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game sends none of the files themselves to us.</p>
+    <p>On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game does not send these files to us. The one exception is a crash report, if you said yes to those: it is written there first and then sent.</p>
     <p>Uninstalling the game on a phone deletes them. On Windows they are in <code>%APPDATA%\Doodle Wizards</code>, and you can delete that folder.</p>
     <p>Your platform may back up app data, for example Steam Cloud, Google backup or iCloud. That copy is kept by the platform under its own privacy policy.</p>
 
@@ -82,22 +83,23 @@
     <p>This part covers the game on Steam only, the demo included. While you play, the game adds to a set of counters and gives them to Steam. They are whole numbers, such as "runs started: 6". They tell us where players stop, what is too hard and which parts of the game are used. They count:</p>
     <ul class="features">
       <li>Runs: how many you started, won or left, and how many reached each minute.</li>
-      <li>What you do in a run: hops, doodles finished or left unfinished, and spells cast, missed or run out.</li>
+      <li>What you do in a run: hops, doodles finished or left unfinished, spells cast and how well they were drawn, and spells you missed or did not cast in time.</li>
       <li>What kind of hit ended a run.</li>
       <li>What you play with: a Steam Deck, a keyboard and mouse, or a kind of controller, and how you draw spells.</li>
-      <li>Which main menu buttons you press, and how often, the Wishlist button included.</li>
+      <li>Which main menu buttons you press, and how often. In the demo also the Wishlist button, there, on the pause screen and at the end of a run.</li>
       <li>Which settings you change and what you set them to, the language included.</li>
     </ul>
-    <p>Steam keeps these counts with your Steam account and adds them up over all players. We use the totals for all players. The game gives Steam no name, no text you typed, no location and no details of your device beyond the kind of controls above.</p>
-    <p>The game does not ask before it counts, and there is no setting to turn it off. The game only counts while it is connected to Steam. How Steam handles the counts is covered by <a href="https://store.steampowered.com/privacy_agreement/">Valve's Privacy Policy</a>.</p>
+    <p>Steam keeps these counts with your Steam account and adds them up over all players. We look at the totals for all players. These counts hold no name, no text you typed, no location and no details of your device except the kind of controls listed above.</p>
+    <p>The game does not ask before it counts, and there is no setting to turn it off. The game counts only if Steam was running when the game started. How Steam handles the counts is covered by <a href="https://store.steampowered.com/privacy_agreement/">Valve's Privacy Policy</a>.</p>
 
     <h2>Crash reports on Steam</h2>
-    <p>The game sends crash reports only if you say yes. If it did not close properly last time, it asks once, the next time it starts, whether it may send them from then on. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Accessibility.</p>
+    <p>The game sends crash reports only if you say yes. If it did not close properly last time, it asks the next time it starts whether it may send them from then on. Once you have answered, it does not ask again. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Accessibility.</p>
     <p>If you said yes and the game crashes or hits an internal error, it sends us a report so we can find and fix the fault. A report holds:</p>
     <ul class="features">
       <li>What went wrong and where in the game's code.</li>
       <li>The game's version, and whether it is the demo or the full game.</li>
-      <li>Technical details of your device: the operating system and its version, the graphics card and its driver, the processor, the memory and free disk space, and the size of your screens.</li>
+      <li>Technical details of your device: the operating system and its version, the graphics card and its driver, the processor, the memory and free disk space, and your screens (how many, their size and refresh rate). On a Steam Deck or a Linux PC also the version of Proton.</li>
+      <li>When the game started, and two random numbers: one for that report and one for that session. Neither is used again.</li>
       <li>After a crash, a small snapshot of the game's memory at that moment, which is what lets us find the fault.</li>
     </ul>
     <p>A report holds no name for you or your PC, no Steam name or ID, no installation number, no save data and no screenshots. The game sends at most 10 reports a day.</p>
@@ -105,7 +107,7 @@
     <p>Crash reports are stored for us by Sentry, in the United States. We have set Sentry not to store the internet address a report arrives from.</p>
 
     <h2>What we do with it</h2>
-    <p>We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry handles crash reports only on our behalf: <a href="https://sentry.io/privacy/">Sentry Privacy Policy</a>.</p>
+    <p>We use the play statistics and crash reports only to fix and improve the game. We do not sell them, share them with anyone else or use them for advertising. Sentry stores the crash reports for us and may use them only as we tell it to: <a href="https://sentry.io/privacy/">Sentry Privacy Policy</a>.</p>
     <p>Crash reports are kept for up to 30 days and then deleted automatically. They hold neither your name nor your account, so we cannot tell which came from you. Steam keeps the play statistics for as long as it keeps them with your account. Earlier versions of the game sent play data to PostHog if you said yes. This version does not, and what was sent before is deleted within one year of being sent.</p>
 
     <h2>What the game does not do</h2>
