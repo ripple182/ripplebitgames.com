@@ -700,8 +700,8 @@ msgstr "Doodle Wizards 개인정보 처리방침"
 #. Web text that wraps: max 70 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "Effective December 19, 2026."
-msgstr "2026년 12월 19일부터 적용됩니다."
+msgid "Effective December 26, 2026."
+msgstr "시행일: 2026년 12월 26일."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 460 characters.
@@ -746,11 +746,11 @@ msgid "The game saves a few files on your own device:"
 msgstr "게임은 여러분의 기기에 파일 몇 개를 저장해요."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 210 characters.
+#. Web text that wraps: max 215 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "Your progress: stages cleared, ink and upgrades, best runs, quests and the Bestiary."
-msgstr "진행 상황: 클리어한 스테이지, 잉크와 업그레이드, 최고 기록, 숙제, 몬스터 도감."
+msgid "Your progress: stages cleared, ink and upgrades, best runs, homework and the Bestiary."
+msgstr "진행 상황: 클리어한 스테이지, 잉크와 업그레이드, 최고 기록을 세운 판, 숙제, 몬스터 도감."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 175 characters.
@@ -781,18 +781,18 @@ msgid "On Steam, a note that says if the game closed properly last time, so that
 msgstr "Steam에서는 지난번에 게임이 제대로 종료되었는지를 알려 주는 메모입니다. 게임은 이를 보고 충돌 보고서에 대해 물어볼 때를 알 수 있습니다."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 383 characters.
+#. Web text that wraps: max 1000 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "On Steam, the files of the crash report tool. They hold a random number for this installation, which is never sent, and how many reports were sent today."
-msgstr "Steam에서는 충돌 보고서 도구의 파일입니다. 이 설치본에 붙인 무작위 숫자와 오늘 보낸 보고서 수가 들어 있습니다. 무작위 숫자는 전송되지 않습니다."
+msgid "On Steam, the files of the crash report tool. They hold a random number for this installation, which is never sent, how many reports were sent today and, after a crash, a short note about it until it is reported. After some crashes they also hold a snapshot of the game's memory. It can include your Windows user name, your PC's name and other settings of your PC. The game never sends that snapshot."
+msgstr "Steam에서는 충돌 보고 도구의 파일이 저장됩니다. 이 파일에는 이 설치본의 무작위 번호(전송되지 않음), 오늘 보낸 보고서 수, 그리고 충돌이 일어난 뒤에는 보고될 때까지 그 충돌에 관한 짧은 기록이 담깁니다. 일부 충돌 뒤에는 게임 메모리의 스냅샷도 담깁니다. 여기에는 Windows 사용자 이름, PC 이름, PC의 기타 설정이 포함될 수 있습니다. 게임은 이 스냅샷을 절대 보내지 않습니다."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 625 characters.
+#. Web text that wraps: max 728 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game does not send these files to us. The one exception is a crash report, if you said yes to those: it is written there first and then sent."
-msgstr "PC에서는 같은 폴더에 게임이 기술 로그 파일을 남길 수도 있습니다. 이 파일들은 여러분의 기기에 머무릅니다. 게임은 이 파일들을 우리에게 보내지 않습니다. 단 하나의 예외는 충돌 보고서입니다. 충돌 보고서를 보내도 된다고 답했다면, 보고서가 먼저 이곳에 기록된 다음 전송됩니다."
+msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game does not send these files to us. The one exception is the short note about a crash. If you said yes to crash reports, it is sent as a crash report the next time the game starts."
+msgstr "PC에서는 게임이 같은 폴더에 기술 로그 파일을 남길 수도 있습니다. 이 파일들은 사용자의 기기에 남습니다. 게임은 이 파일들을 저희에게 보내지 않습니다. 단 하나의 예외는 충돌에 관한 짧은 기록입니다. 충돌 보고서에 동의했다면, 다음에 게임을 시작할 때 이 기록이 충돌 보고서로 전송됩니다."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
@@ -888,18 +888,18 @@ msgid "Crash reports on Steam"
 msgstr "Steam의 충돌 보고서"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 878 characters.
+#. Web text that wraps: max 855 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "The game sends crash reports only if you say yes. If it did not close properly last time, it asks the next time it starts whether it may send them from then on. Once you have answered, it does not ask again. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Accessibility."
-msgstr "게임은 여러분이 예라고 답한 경우에만 충돌 보고서를 보냅니다. 지난번에 게임이 제대로 종료되지 않았다면, 다음 실행 때 그때부터 보고서를 보내도 되는지 묻습니다. 한 번 답하면 다시 묻지 않습니다. 이전 버전에서 예 또는 아니요로 답했다면 그 답이 그대로 적용됩니다. 답은 언제든 설정의 접근성 항목에서 바꿀 수 있습니다."
+msgid "The game sends crash reports only if you say yes. If it did not close properly last time, it asks the next time it starts whether it may send them from then on. Once you have answered, it does not ask again. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Game."
+msgstr "게임은 사용자가 동의한 경우에만 충돌 보고서를 보냅니다. 지난번에 게임이 정상적으로 종료되지 않았다면, 다음에 시작할 때 앞으로 충돌 보고서를 보내도 되는지 묻습니다. 한 번 답하면 다시 묻지 않습니다. 이전 버전에서 동의하거나 거절했다면 그 답은 그대로 유지됩니다. 답은 언제든지 설정의 ‘게임’ 탭에서 바꿀 수 있습니다."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 335 characters.
+#. Web text that wraps: max 473 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "If you said yes and the game crashes or hits an internal error, it sends us a report so we can find and fix the fault. A report holds:"
-msgstr "예라고 답했고 게임이 충돌하거나 내부 오류가 나면, 오류를 찾아 고칠 수 있도록 우리에게 보고서를 보냅니다. 보고서에는 다음이 들어 있습니다."
+msgid "If you said yes and the game hits an internal error, it sends us a report so we can find and fix the fault. If the game crashes, it sends the report the next time it starts. A report holds:"
+msgstr "동의한 상태에서 게임에 내부 오류가 발생하면, 저희가 문제를 찾아 고칠 수 있도록 게임이 보고서를 보냅니다. 게임이 충돌하면 다음에 시작할 때 보고서를 보냅니다. 보고서에 담기는 내용은 다음과 같습니다."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 113 characters.
@@ -930,11 +930,11 @@ msgid "The time the program was started, and two random numbers: one for that re
 msgstr "프로그램을 시작한 시각과 무작위 숫자 두 개: 하나는 그 보고서용이고, 하나는 프로그램을 그렇게 시작한 그 한 번을 위한 것입니다. 둘 다 다시 쓰지 않습니다."
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 265 characters.
+#. Web text that wraps: max 400 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "After a crash, a small snapshot of the game's memory at that moment, which is what lets us find the fault."
-msgstr "충돌이 났을 때는 그 순간 게임 메모리의 작은 스냅샷이 들어갑니다. 이것으로 오류를 찾을 수 있습니다."
+msgid "After a crash, a short note that says that the game crashed and when, which of the game's scripts were running, and the error right before it, if there was one."
+msgstr "충돌이 일어난 뒤에는, 게임이 충돌했다는 사실과 그 시각, 실행 중이던 게임 스크립트, 그리고 직전에 오류가 있었다면 그 오류를 담은 짧은 기록."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 403 characters.
@@ -944,11 +944,11 @@ msgid "A report holds no name for you or your PC, no Steam name or ID, no instal
 msgstr "보고서에는 당신이나 PC의 이름, Steam 이름이나 ID, 설치 번호, 저장 데이터, 스크린샷이 들어 있지 않습니다. 게임은 하루에 보고서를 최대 10개까지 보냅니다."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 683 characters.
+#. Web text that wraps: max 590 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "A report can include the folders the game and its files were loaded from, and a folder on your PC can have your Windows user name in it. The game removes user names from the text it sends, and we have set Sentry to remove them from the rest of a report before it is stored."
-msgstr "보고서에는 게임과 게임 파일을 불러온 폴더가 들어갈 수 있고, PC의 폴더 이름에 Windows 사용자 이름이 들어 있을 수 있습니다. 게임은 보내는 텍스트에서 사용자 이름을 지우고, Sentry는 보고서를 저장하기 전에 나머지 부분에서도 사용자 이름을 지우도록 설정해 두었습니다."
+msgid "The text of an error can name a folder on your PC. If it is inside your user folder, the game takes your user name out before it sends the report. A report holds no snapshot of the game's memory and no list of the files the game loaded."
+msgstr "오류 메시지에는 PC의 폴더 이름이 들어 있을 수 있습니다. 그 폴더가 사용자 폴더 안에 있으면, 게임은 보고서를 보내기 전에 사용자 이름을 지웁니다. 보고서에는 게임 메모리의 스냅샷도, 게임이 불러온 파일 목록도 담기지 않습니다."
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 350 characters.
@@ -1064,6 +1064,20 @@ msgstr "Steam"
 msgctxt "privacy/p"
 msgid "On Steam the game starts Steam so the Steam overlay works and so it can keep the play statistics described above and read them back. It does not read your Steam profile or friends. What Steam collects is covered by <a>Valve's Privacy Policy</a>."
 msgstr "Steam에서는 Steam 오버레이가 작동하고, 위에 설명한 플레이 통계를 기록하고 다시 읽을 수 있도록 게임이 Steam을 시작합니다. 게임은 여러분의 Steam 프로필이나 친구를 읽지 않습니다. Steam이 무엇을 수집하는지는 <a>Valve 개인정보 처리방침</a>에 나와 있습니다."
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 390 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "The game, the demo included, also reads which language you picked for it in Steam. It uses that language unless you pick another one in the game's Settings."
+msgstr "게임은 체험판을 포함해, Steam에서 이 게임에 대해 선택한 언어도 읽습니다. 게임의 설정에서 다른 언어를 고르지 않는 한 그 언어를 사용합니다."
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 765 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "The full game also unlocks Steam achievements. When you finish a Homework goal, the game tells Steam, and it asks Steam which achievements you already have. The demo does not do this. Steam keeps your achievements with your Steam account and can show them to other people, depending on your Steam settings."
+msgstr "정식 버전에서는 Steam 도전 과제도 잠금 해제됩니다. 숙제 목표를 완료하면 게임이 이를 Steam에 알리며, 이미 달성한 도전 과제가 무엇인지 Steam에 물어봅니다. 체험판은 이렇게 하지 않습니다. Steam은 도전 과제를 Steam 계정과 함께 보관하며, Steam 설정에 따라 다른 사람에게 보여 줄 수 있습니다."
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 30 characters.
