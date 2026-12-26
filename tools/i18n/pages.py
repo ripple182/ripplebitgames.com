@@ -26,11 +26,11 @@ POT = TRANSLATIONS / "messages.pot"
 SITE = "https://ripplebitgames.com"
 
 # The same order as the language menu on every page.
-LANGS = ["zh_CN", "ru", "es", "pt_BR", "de", "fr", "tr", "pl", "ko", "ja", "zh_TW", "it"]
-HTML_LANG = {"zh_CN": "zh-Hans", "ru": "ru", "es": "es", "pt_BR": "pt-BR", "de": "de", "fr": "fr", "tr": "tr",
-             "pl": "pl", "ko": "ko", "ja": "ja", "zh_TW": "zh-Hant", "it": "it"}
+LANGS = ["zh_CN", "ru", "es", "es_MX", "pt_BR", "de", "fr", "tr", "pl", "ko", "ja", "zh_TW", "it", "uk"]
+HTML_LANG = {"zh_CN": "zh-Hans", "ru": "ru", "es": "es", "es_MX": "es-MX", "pt_BR": "pt-BR", "de": "de", "fr": "fr", "tr": "tr",
+             "pl": "pl", "ko": "ko", "ja": "ja", "zh_TW": "zh-Hant", "it": "it", "uk": "uk"}
 # Patrick Hand has no Cyrillic or CJK letters: these pages load a second Google font.
-EXTRA_FONT = {"ru": "Pangolin", "zh_CN": "Noto+Sans+SC", "zh_TW": "Noto+Sans+TC", "ja": "Noto+Sans+JP",
+EXTRA_FONT = {"ru": "Pangolin", "uk": "Pangolin", "zh_CN": "Noto+Sans+SC", "zh_TW": "Noto+Sans+TC", "ja": "Noto+Sans+JP",
               "ko": "Noto+Sans+KR"}
 
 
@@ -394,21 +394,12 @@ def values(page: Page, code: str) -> dict[str, str]:
 
 
 ZH_ART = {"zh_CN", "zh_TW"}     # the logo and capsules with the Chinese name
-PRESS_MEDIA = Path(__file__).with_name("press_media.html")
 
 
 def _press(src: str, code: str) -> str:
-    # Each language's own screenshots and clips (the game in that language, #4): the two
-    # galleries come from press_media.html, whose English is the translator's source.
-    media = PRESS_MEDIA.read_text(encoding="utf-8").replace("\r\n", "\n").replace("@CODE@", code)
-    shots, clips = media.split("    </div>\n", 1)
-    shots += "    </div>"
-    clips = clips.rstrip("\n")
-    galleries = list(re.finditer(r'    <div class="gallery">\n.*?\n    </div>', src, re.S))
-    assert len(galleries) >= 2, "press page: expected the screenshot and clip galleries"
-    first, second = galleries[0], galleries[1]
-    src = src[:first.start()] + shots + src[first.end():second.start()] + clips + src[second.end():]
-    src = src.replace("1280 × 720 MP4", "616 × 346 MP4")
+    # Each language's own screenshots and clips (the game in that language, #4), under the
+    # English file names: tools/press_kit.py writes them.
+    src = re.sub(r'="/DoodleWizards/press/(screenshots|clips)/', rf'="/DoodleWizards/press/{code}/\1/', src)
     src = src.replace('href="/DoodleWizards/press/doodle-wizards-presskit.zip"',
                       f'href="/DoodleWizards/press/{code}/doodle-wizards-presskit-{code}.zip"')
     src = re.sub(r"\(\.zip, \d+ MB\)", "(.zip, {size} MB)", src)

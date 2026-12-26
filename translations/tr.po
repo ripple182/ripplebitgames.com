@@ -391,39 +391,99 @@ msgid "About the game"
 msgstr "Oyun hakkında"
 
 #. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 625 characters.
+#. Web text that wraps: max 673 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/p"
-msgid "A 3D survivors-like set on a notebook page: draw spells, grow absurd builds, survive the doodle horde. Pick one of 8 drawing wizards, from Pencil to Paint. Win a page in 10 minutes, or take the portal and push your build further. Plays on Steam Deck."
-msgstr "Bir defter sayfasında geçen 3D survivors-like: büyüler çiz, çılgın buildler kur ve karalama ordusundan sağ çık. Kurşun Kalem'den Fırça'ya, 8 çizim büyücüsünden birini seç. Bir sayfayı 10 dakikada geç ya da portala girip buildini daha da ileri taşı. Steam Deck'te oynanır."
+msgid "A 3D survivors-like set on a notebook page. Draw spells, grow absurd builds and survive the doodle horde. Pick one of 8 drawing wizards, from Pencil to Paint. Beat the boss before 10 minutes are up, then take the portal and push your build further. Plays on Steam Deck."
+msgstr "Bir defter sayfasında geçen 3D survivors-like. Büyüler çiz, çılgın buildler kur ve karalama ordusundan sağ çık. Kurşun Kalem'den Fırça'ya, 8 çizim büyücüsünden birini seç. 10 dakika dolmadan Son Boss'u yen, sonra portala girip buildini daha da ileri taşı. Steam Deck'te oynanır."
+
+#. On the Doodle Wizards press kit page: a heading. Element: html > body > main > h3.
+#. Web text that wraps: max 60 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h3"
+msgid "Survive the doodle horde"
+msgstr "Karalama ordusundan sağ çık"
 
 #. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 205 characters.
+#. Web text that wraps: max 215 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/li"
-msgid "Cast spells by drawing them. A spiral is a Dust Devil, a hook is a Rainbow Streak."
-msgstr "Büyüleri çizerek yap. Bir sarmal Toz Hortumu, bir kanca da Gökkuşağı Şeridi olur."
+msgid "The boss lands at 8 minutes. Beat it before 10, then take the portal to the next tier."
+msgstr "8 dakika dolunca Son Boss iner. 10 dakika dolmadan onu yen, sonra portaldan bir sonraki kademeye geç."
 
 #. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 260 characters.
+#. Web text that wraps: max 405 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/li"
-msgid "Eight wizards, each a different art tool, like Pencil, Chalk, Paint and Marker. Each has its own spells."
-msgstr "Sekiz büyücü, her biri farklı bir çizim aracı: Kurşun Kalem, Tebeşir, Fırça, Keçeli Kalem gibi. Her birinin kendi büyüleri var."
+msgid "18 big moments take over the page. Draw a line and ride it as a roller coaster. Sign your name and drive it. Draw a monster its mouth and watch it eat the others."
+msgstr "18 büyük olay sayfayı ele geçirir. Bir çizgi çiz ve ona hız treni gibi bin. İmzanı at ve onu araba gibi sür. Bir canavarın ağzını çiz ve diğerlerini yemesini izle."
 
 #. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 135 characters.
+#. Web text that wraps: max 225 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/li"
-msgid "Level up and pile on spells until the page is covered."
-msgstr "Seviye atla ve sayfa tamamen kaplanana kadar büyü üstüne büyü yığ."
+msgid "Draw spells and stack them into absurd builds. 24 spells, from Paint Splash to Dust Devil."
+msgstr "Büyüler çiz ve onları çılgın buildlere dönüştür. Boya Sıçraması'ndan Toz Hortumu'na 24 büyü."
 
 #. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 290 characters.
+#. Web text that wraps: max 273 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/li"
-msgid "Four stages, each with its own boss: the Eraser King, the Electric Sharpener, the Inkwell and the Crayon Box Dragon."
-msgstr "Dört bölüm, her birinin kendi boss'u var: Silgi Kralı, Elektrikli Kalemtıraş, Hokka ve Boya Kutusu Ejderhası."
+msgid "The 8 wizards are Pencil, Pen, Chalk, Charcoal, Crayon, Marker, Paint and Pastel, each with their own spells."
+msgstr "8 büyücü: Kurşun Kalem, Tükenmez Kalem, Tebeşir, Kömür Kalem, Mum Boya, Keçeli Kalem, Fırça ve Pastel, her birinin kendi büyüleri var."
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 155 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "The 4 stages are Sketchbook, Classroom, Office and Art Studio."
+msgstr "4 bölüm: Çizim Defteri, Sınıf, Ofis ve Sanat Atölyesi."
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Web text that wraps: max 160 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "Each stage has a final final boss that waits after the top tier."
+msgstr "Her bölümde, en üst kademeden sonra seni bir En Son Boss bekliyor."
+
+#. On the Doodle Wizards press kit page: a heading. Element: html > body > main > h3.
+#. Web text that wraps: max 40 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/h3"
+msgid "Draw your spells"
+msgstr "Büyülerini çiz"
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 415 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "<strong>The notebook is the world.</strong> Every enemy is a doodle and every stage is a page. Monsters you kill fall through the paper, and the hole gets taped shut."
+msgstr "<strong>Defter, dünyanın ta kendisi.</strong> Her düşman bir karalama, her bölüm bir sayfa. Öldürdüğün canavarlar kâğıdı delip düşer, delik de bantla kapatılır."
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 315 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "<strong>Draw your spells.</strong> Use mouse on PC, right joystick on controller, your finger or right trackpad on Steam Deck."
+msgstr "<strong>Büyülerini çiz.</strong> PC'de fareyle, kontrolcüde sağ analog çubukla, Steam Deck'te parmağınla ya da sağ dokunmatik yüzeyle."
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 193 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "<strong>Full 3D.</strong> The horde comes from every side, not a flat screen."
+msgstr "<strong>Tamamen 3D.</strong> Düşmanlar dört bir yandan gelir."
+
+#. On the Doodle Wizards press kit page: a list item. Element: html > body > main > ul.features > li.
+#. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
+#. Web text that wraps: max 165 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/li"
+msgid "<strong>Plays on Steam Deck</strong> with full controller support."
+msgstr "<strong>Steam Deck'te oynanır</strong>, tam kontrolcü desteğiyle."
 
 #. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 45 characters.
@@ -461,49 +521,60 @@ msgid "1920 × 1080. Click one for the full size."
 msgstr "1920 × 1080. Tam boyut için birine tıkla."
 
 #. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
-#. Web text that wraps: max 338 characters.
+#. Web text that wraps: max 363 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/img@alt"
-msgid "The Pencil wizard nails the Graphite Shard gesture, firing pencil shards at the Wastepaper Basket mini-boss on a lined sketchbook page."
-msgstr "Kurşun Kalem büyücüsü Grafit Parçası hareketini kusursuz çiziyor ve çizgili bir çizim defteri sayfasında Çöp Sepeti mini boss'una kalem parçaları fırlatıyor."
+msgid "The pencil wizard casts a spell by drawing its shape. The card at the top of the notebook page shows the shape and grades the drawing as perfect."
+msgstr "Kurşun Kalem büyücüsü, büyünün şeklini çizerek büyü yapıyor. Defter sayfasının üst kısmındaki kart şekli gösteriyor ve çizimi mükemmel olarak değerlendiriyor."
 
 #. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
-#. Web text that wraps: max 453 characters.
+#. Web text that wraps: max 310 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/img@alt"
-msgid "The Marker wizard stands next to the Crayon Box Dragon as it breathes a rainbow of crayon colors across a paint-splattered art studio floor, with paint cans and erasers crowding in."
-msgstr "Keçeli Kalem büyücüsü Boya Kutusu Ejderhası'nın yanında duruyor; ejderha boya lekeleriyle dolu bir sanat atölyesi zeminine gökkuşağı gibi mum boya renkleri püskürtüyor, boya kavanozları ve silgiler de etrafı sarıyor."
+msgid "A wizard rides a roller coaster with three loops while a pencil is still drawing the track. Monsters ride along in the cars."
+msgstr "Bir büyücü, kurşun kalem raylarını çizmeye devam ederken üç taklalı bir hız trenine biniyor. Canavarlar da vagonlarda yolculuk ediyor."
 
 #. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
-#. Shown on the translated pages only (each language's own screenshots and clips).
-#. Web text that wraps: max 385 characters.
+#. Web text that wraps: max 255 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/img@alt"
-msgid "The Paint wizard draws the Paint Splash gesture and gets a Perfect, while the Crayon Box Dragon and a crowd of art supplies push in across the Art Studio."
-msgstr "Fırça büyücüsü Boya Sıçraması hareketini çizip “Mükemmel!” alıyor; bu sırada Boya Kutusu Ejderhası ve bir sürü sanat malzemesi Sanat Atölyesi'nin dört bir yanından yaklaşıyor."
+msgid "The pencil wizard fights the Eraser King, a big pink eraser stuck full of pencils, on a notebook page."
+msgstr "Kurşun Kalem büyücüsü, bir defter sayfasında her yanına kurşun kalemler saplanmış iri, pembe bir silgi olan Silgi Kralı ile savaşıyor."
 
 #. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
-#. Shown on the translated pages only (each language's own screenshots and clips).
-#. Web text that wraps: max 368 characters.
+#. Web text that wraps: max 290 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/img@alt"
-msgid "The Paint wizard stands on a notebook page as the Eraser King, a big pink eraser stuck with pencils, charges in, with a blue paint splash overhead."
-msgstr "Fırça büyücüsü bir defter sayfasında duruyor; üstüne kalemler saplanmış büyük pembe bir silgi olan Silgi Kralı ona doğru hücum ediyor, yukarıda mavi bir boya sıçraması var."
+msgid "A signature in cursive drives across a chalkboard on red wheels. A wizard sits on top and the monsters get run over."
+msgstr "El yazısıyla atılmış bir imza, kırmızı tekerlekler üzerinde kara tahtada ilerliyor. Üstünde bir büyücü oturuyor ve canavarlar altında eziliyor."
 
 #. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
-#. Web text that wraps: max 370 characters.
+#. Web text that wraps: max 255 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/img@alt"
-msgid "The small Charcoal wizard dodges at the mouth of the Marker Whale, a red whale with a rainbow fin of marker caps, while soot bombs go off around it."
-msgstr "Küçük Kömür Kalem büyücüsü, Keçeli Kalem Balinası'nın ağzının dibinde kaçıyor. Bu kırmızı balinanın keçeli kalem kapaklarından gökkuşağı renkli bir yüzgeci var. Etrafında is bombaları patlıyor."
+msgid "A giant paper ball with one red eye swallows smaller monsters with the big mouth that was drawn on it."
+msgstr "Tek kırmızı gözlü dev bir kâğıt topu, üzerine çizilmiş kocaman ağzıyla daha küçük canavarları yutuyor."
 
 #. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
-#. Shown on the translated pages only (each language's own screenshots and clips).
-#. Web text that wraps: max 330 characters.
+#. Web text that wraps: max 270 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/img@alt"
-msgid "Eraser Form: the monsters turn back into pencil sketches, and the wizard, now a living pink eraser, rubs them off the notebook page."
-msgstr "Silgi Formu: canavarlar yeniden kurşun kalem eskizine dönüşüyor ve canlı pembe bir silgiye dönüşen büyücü onları defter sayfasından siliyor."
+msgid "The pencil wizard's graphite shards knock a group of monsters through the page and leave holes in the paper."
+msgstr "Kurşun Kalem büyücüsünün grafit parçaları bir grup canavarı sayfanın içinden geçiriyor ve kâğıtta delikler bırakıyor."
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
+#. Web text that wraps: max 228 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "On a yellow legal pad, a big clipboard monster holds the player's health bar over its head."
+msgstr "Sarı çizgili bir not defterinde, büyük bir klipsli pano canavarı oyuncunun can çubuğunu başının üstünde tutuyor."
+
+#. On the Doodle Wizards press kit page: an image's alt text (read by screen readers). Element: html > body > main > div.gallery > a > img.
+#. Web text that wraps: max 275 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/img@alt"
+msgid "The number 1000 is written across the page in red marker, and hundreds of red dots spiral out from the wizard."
+msgstr "Sayfaya kırmızı keçeli kalemle boydan boya 1000 sayısı yazılmış ve büyücüden yüzlerce kırmızı nokta sarmal çizerek yayılıyor."
 
 #. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2#clips.
 #. Web text that wraps: max 35 characters.
@@ -513,58 +584,67 @@ msgid "Gameplay clips"
 msgstr "Oynanış klipleri"
 
 #. On the Doodle Wizards press kit page: a paragraph. Element: html > body > main > p.small.
-#. Shown on the translated pages only (each language's own screenshots and clips).
-#. Web text that wraps: max 185 characters.
+#. Web text that wraps: max 188 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/p"
-msgid "616 × 346 MP4, no audio. Right-click to save, or grab them all in the zip."
-msgstr "616 × 346 MP4, sessiz. Kaydetmek için sağ tıkla ya da hepsini zip içinde indir."
+msgid "1280 × 720 MP4, no audio. Right-click to save, or grab them all in the zip."
+msgstr "1280 × 720 MP4, sessiz. Kaydetmek için sağ tıklayın veya hepsini zip dosyasıyla indirin."
 
 #. On the Doodle Wizards press kit page: a video's label (read by screen readers). Element: html > body > main > div.gallery > figure > video.
-#. Shown on the translated pages only (each language's own screenshots and clips).
-#. Web text that wraps: max 80 characters.
+#. Web text that wraps: max 133 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/video@aria-label"
-msgid "Crayon takes on the Eraser King."
-msgstr "Mum Boya, Silgi Kralı'na karşı."
+msgid "Draw a monster its mouth and watch it eat the others."
+msgstr "Bir canavarın ağzını çiz ve diğerlerini yemesini izle."
 
 #. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery > figure > figcaption.
-#. Shown on the translated pages only (each language's own screenshots and clips).
-#. Web text that wraps: max 80 characters.
+#. Web text that wraps: max 133 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/figcaption"
-msgid "Crayon takes on the Eraser King."
-msgstr "Mum Boya, Silgi Kralı'na karşı."
+msgid "Draw a monster its mouth and watch it eat the others."
+msgstr "Bir canavarın ağzını çiz ve diğerlerini yemesini izle."
 
 #. On the Doodle Wizards press kit page: a video's label (read by screen readers). Element: html > body > main > div.gallery > figure > video.
-#. Web text that wraps: max 140 characters.
+#. Web text that wraps: max 110 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/video@aria-label"
-msgid "Overtime in the Art Studio. Everything shows up at once."
-msgstr "Sanat Atölyesi'nde fazla mesai. Her şey aynı anda geliyor."
+msgid "Draw a line and ride it as a roller coaster."
+msgstr "Bir çizgi çiz ve ona hız treni gibi bin."
 
 #. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery > figure > figcaption.
-#. Web text that wraps: max 140 characters.
+#. Web text that wraps: max 110 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/figcaption"
-msgid "Overtime in the Art Studio. Everything shows up at once."
-msgstr "Sanat Atölyesi'nde fazla mesai. Her şey aynı anda geliyor."
+msgid "Draw a line and ride it as a roller coaster."
+msgstr "Bir çizgi çiz ve ona hız treni gibi bin."
 
 #. On the Doodle Wizards press kit page: a video's label (read by screen readers). Element: html > body > main > div.gallery > figure > video.
-#. Shown on the translated pages only (each language's own screenshots and clips).
-#. Web text that wraps: max 138 characters.
+#. Web text that wraps: max 70 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/video@aria-label"
-msgid "Draw the Paint Splash, get a Perfect, splash the crowd."
-msgstr "Boya Sıçraması'nı çiz, “Mükemmel!” al ve kalabalığı boyaya bula."
+msgid "Sign your name and drive it."
+msgstr "İmzanı at ve onu araba gibi sür."
 
 #. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery > figure > figcaption.
-#. Shown on the translated pages only (each language's own screenshots and clips).
-#. Web text that wraps: max 138 characters.
+#. Web text that wraps: max 70 characters.
 #: ripplebitgames.com/DoodleWizards/press/<lang>/
 msgctxt "press/figcaption"
-msgid "Draw the Paint Splash, get a Perfect, splash the crowd."
-msgstr "Boya Sıçraması'nı çiz, “Mükemmel!” al ve kalabalığı boyaya bula."
+msgid "Sign your name and drive it."
+msgstr "İmzanı at ve onu araba gibi sür."
+
+#. On the Doodle Wizards press kit page: a video's label (read by screen readers). Element: html > body > main > div.gallery > figure > video.
+#. Web text that wraps: max 113 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/video@aria-label"
+msgid "Draw one more zero and 100 shots become 1000."
+msgstr "Bir sıfır daha çizin, 100 atış 1000 olsun."
+
+#. On the Doodle Wizards press kit page: a caption under a clip or image. Element: html > body > main > div.gallery > figure > figcaption.
+#. Web text that wraps: max 113 characters.
+#: ripplebitgames.com/DoodleWizards/press/<lang>/
+msgctxt "press/figcaption"
+msgid "Draw one more zero and 100 shots become 1000."
+msgstr "Bir sıfır daha çizin, 100 atış 1000 olsun."
 
 #. On the Doodle Wizards press kit page: a section heading. Element: html > body > main > h2#art.
 #. Web text that wraps: max 50 characters.
