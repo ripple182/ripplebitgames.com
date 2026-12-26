@@ -22,19 +22,16 @@ files = "translations/{code}.po"
 [providers]
 translator = "claude_cli"
 # The same two reviewers as the game (DoodleWizardsGodot/lingo.toml): a string is flagged when either flags it.
-reviewers = ["gemini", "codex_cli"]
+reviewers = ["antigravity", "codex_cli"]
 
 # The Claude Code CLI on the developer's login: $0 at the margin.
 [providers.claude_cli]
 model = "sonnet"
 
-# The paid reviewer: every run stops at a quote the user approves (lingo approve). The key is GEMINI_API_KEY.
-[providers.gemini]
-model = "gemini-3.1-pro-preview"
-usd_per_million_input = 2.0
-usd_per_million_output = 12.0
-thinking_tokens_per_call = 1900
-max_output_tokens = 16384
+# The first reviewer: Gemini 4 Hydrogen through Google's Antigravity CLI (agy) on the owner's sign-in, $0 a call,
+# with a weekly limit on the free plan (about 60 calls; `agy usage`). At the limit, run the same command again later.
+[providers.antigravity]
+model = "gemini-4-hydrogen-high"
 
 # The second reviewer: the Codex CLI on the developer's ChatGPT login, $0 at the margin.
 [providers.codex_cli]
