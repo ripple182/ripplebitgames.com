@@ -15,7 +15,7 @@
       var p = location.pathname;
       var dirs = { "press": "press", "privacy": "privacy", "zh_cn": "zh_CN", "zh-cn": "zh_CN", "zh-hans": "zh_CN",
         "zh_tw": "zh_TW", "zh-tw": "zh_TW", "zh-hant": "zh_TW", "pt_br": "pt_BR", "pt-br": "pt_BR",
-        "ru": "ru", "es": "es", "de": "de", "fr": "fr", "tr": "tr", "pl": "pl", "ko": "ko", "ja": "ja", "it": "it" };
+        "es_mx": "es_MX", "es-mx": "es_MX", "es-419": "es_MX", "ru": "ru", "es": "es", "de": "de", "fr": "fr", "tr": "tr", "pl": "pl", "ko": "ko", "ja": "ja", "it": "it", "uk": "uk" };
       var parts = p.split("/");
       var first = (parts[1] || "").toLowerCase();
       if (first === "doodlewizards") {
@@ -82,6 +82,13 @@
         "p": "Aquí todavía no hay nada dibujado.",
         "card": "Ir a la página del juego."
        },
+       "es_MX": {
+        "lang": "es-MX",
+        "title": "Página no encontrada",
+        "h1": "Esta página se borró.",
+        "p": "Aquí todavía no hay nada dibujado.",
+        "card": "Ir a la página del juego."
+       },
        "pt_BR": {
         "lang": "pt-BR",
         "title": "Página não encontrada",
@@ -144,6 +151,13 @@
         "h1": "Questa pagina è stata cancellata.",
         "p": "Qui non c'è ancora nessun disegno.",
         "card": "Vai alla pagina del gioco."
+       },
+       "uk": {
+        "lang": "uk",
+        "title": "Сторінку не знайдено",
+        "h1": "Цю сторінку стерли.",
+        "p": "Тут ще нічого не намальовано.",
+        "card": "Перейти на сторінку гри."
        }
       };
       var pick = null;
@@ -154,6 +168,7 @@
         var l = prefs[j].toLowerCase();
         if (/^zh\b/.test(l)) pick = /tw|hk|mo|hant/.test(l) ? "zh_TW" : "zh_CN";
         else if (/^pt\b/.test(l)) pick = "pt_BR";
+        else if (/^es-(?!es\b)/.test(l)) pick = "es_MX";
         else if (T.hasOwnProperty(l.split("-")[0])) pick = l.split("-")[0];
       }
       if (!pick || pick === "en") return;
