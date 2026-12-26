@@ -700,8 +700,8 @@ msgstr "涂鸦法师 Doodle Wizards 隐私政策"
 #. Web text that wraps: max 70 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "Effective December 19, 2026."
-msgstr "自2026年12月19日起生效。"
+msgid "Effective December 26, 2026."
+msgstr "自2026年12月26日起生效。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 460 characters.
@@ -746,11 +746,11 @@ msgid "The game saves a few files on your own device:"
 msgstr "游戏会在你自己的设备上保存几个文件："
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 210 characters.
+#. Web text that wraps: max 215 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "Your progress: stages cleared, ink and upgrades, best runs, quests and the Bestiary."
-msgstr "你的进度：已通关的关卡、墨水和升级、最佳成绩、作业和怪物图鉴。"
+msgid "Your progress: stages cleared, ink and upgrades, best runs, homework and the Bestiary."
+msgstr "你的进度：已通过的关卡、墨水和升级、最佳成绩、作业以及怪物图鉴。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 175 characters.
@@ -781,18 +781,18 @@ msgid "On Steam, a note that says if the game closed properly last time, so that
 msgstr "在 Steam 上，这是一条记录上次游戏是否正常关闭的备注，这样游戏就知道什么时候该询问崩溃报告的事。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 383 characters.
+#. Web text that wraps: max 1000 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "On Steam, the files of the crash report tool. They hold a random number for this installation, which is never sent, and how many reports were sent today."
-msgstr "在 Steam 上，这是崩溃报告工具的文件。里面有一个针对本次安装的随机数字（它不会被发送），以及今天已发送的报告数量。"
+msgid "On Steam, the files of the crash report tool. They hold a random number for this installation, which is never sent, how many reports were sent today and, after a crash, a short note about it until it is reported. After some crashes they also hold a snapshot of the game's memory. It can include your Windows user name, your PC's name and other settings of your PC. The game never sends that snapshot."
+msgstr "在 Steam 版上，还有崩溃报告工具的文件。其中保存着本次安装的一个随机编号（这个编号从不发送）、当天已发送的报告数量，以及在崩溃之后、上报之前保存的一条关于该次崩溃的简短记录。在某些崩溃之后，其中还会保存一份游戏内存快照。快照中可能包含你的 Windows 用户名、电脑名称以及电脑的其他设置。游戏从不发送这份快照。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 625 characters.
+#. Web text that wraps: max 728 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game does not send these files to us. The one exception is a crash report, if you said yes to those: it is written there first and then sent."
-msgstr "在 PC 上，游戏还可以在同一个文件夹里保存一个技术日志文件。这些文件留在你的设备上。游戏不会把这些文件发送给我们。唯一的例外是崩溃报告，前提是你对崩溃报告选了同意：它会先写在那里，然后再发送。"
+msgid "On a PC the game can also keep a technical log file in the same folder. These files stay on your device. The game does not send these files to us. The one exception is the short note about a crash. If you said yes to crash reports, it is sent as a crash report the next time the game starts."
+msgstr "在电脑上，游戏还可能在同一文件夹中保存一个技术日志文件。这些文件保留在你的设备上。游戏不会把这些文件发送给我们。唯一的例外是关于崩溃的那条简短记录。如果你同意发送崩溃报告，它会在下次启动游戏时作为崩溃报告发送。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Keep every tag (<a>, <a1>, <wbr>, ...) as it is, around the same words.
@@ -888,18 +888,18 @@ msgid "Crash reports on Steam"
 msgstr "Steam 上的崩溃报告"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 878 characters.
+#. Web text that wraps: max 855 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "The game sends crash reports only if you say yes. If it did not close properly last time, it asks the next time it starts whether it may send them from then on. Once you have answered, it does not ask again. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Accessibility."
-msgstr "只有在你同意时，游戏才会发送崩溃报告。如果上一次游戏没有正常关闭，下次启动时它会询问，今后是否可以发送崩溃报告。你回答之后，它不会再问。如果你在早期版本中选择过同意或不同意，这个回答仍然有效。你可以随时在设置的辅助功能中更改你的选择。"
+msgid "The game sends crash reports only if you say yes. If it did not close properly last time, it asks the next time it starts whether it may send them from then on. Once you have answered, it does not ask again. If you said yes or no in an earlier version, that answer still counts. You can change your answer at any time in Settings, under Game."
+msgstr "只有在你同意的情况下，游戏才会发送崩溃报告。如果游戏上次没有正常关闭，它会在下次启动时询问今后是否可以发送崩溃报告。你回答过之后，它不会再次询问。如果你在早期版本中已经选择过同意或不同意，那个选择仍然有效。你可以随时在设置的“游戏”中更改你的选择。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 335 characters.
+#. Web text that wraps: max 473 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "If you said yes and the game crashes or hits an internal error, it sends us a report so we can find and fix the fault. A report holds:"
-msgstr "如果你选择了同意，而游戏崩溃或遇到内部错误，它会向我们发送一份报告，让我们能找到并修复故障。报告包含："
+msgid "If you said yes and the game hits an internal error, it sends us a report so we can find and fix the fault. If the game crashes, it sends the report the next time it starts. A report holds:"
+msgstr "如果你已同意，当游戏遇到内部错误时，它会向我们发送一份报告，以便我们找出并修复问题。如果游戏崩溃，它会在下次启动时发送报告。一份报告包含："
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
 #. Web text that wraps: max 113 characters.
@@ -930,11 +930,11 @@ msgid "The time the program was started, and two random numbers: one for that re
 msgstr "程序启动的时间，以及两个随机数：一个对应这份报告，一个对应程序的这次启动。这两个数都不会再次使用。"
 
 #. On the Doodle Wizards privacy policy: a list item. Element: html > body > main > ul.features > li.
-#. Web text that wraps: max 265 characters.
+#. Web text that wraps: max 400 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/li"
-msgid "After a crash, a small snapshot of the game's memory at that moment, which is what lets us find the fault."
-msgstr "崩溃之后，游戏当时内存的一小份快照，我们正是靠它找到故障。"
+msgid "After a crash, a short note that says that the game crashed and when, which of the game's scripts were running, and the error right before it, if there was one."
+msgstr "崩溃之后的一条简短记录，写明游戏发生了崩溃以及崩溃时间、当时正在运行游戏的哪些脚本，以及崩溃前一刻出现的错误（如果有）。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 403 characters.
@@ -944,11 +944,11 @@ msgid "A report holds no name for you or your PC, no Steam name or ID, no instal
 msgstr "报告中不含你或你的电脑的名称，不含 Steam 名称或 ID，不含安装编号，不含存档数据，也不含截图。游戏每天最多发送 10 份报告。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
-#. Web text that wraps: max 683 characters.
+#. Web text that wraps: max 590 characters.
 #: ripplebitgames.com/DoodleWizards/privacy/<lang>/
 msgctxt "privacy/p"
-msgid "A report can include the folders the game and its files were loaded from, and a folder on your PC can have your Windows user name in it. The game removes user names from the text it sends, and we have set Sentry to remove them from the rest of a report before it is stored."
-msgstr "报告可能包含游戏及其文件的加载文件夹，而电脑上的文件夹名里可能带有你的 Windows 用户名。游戏会从它发送的文字中删除用户名，我们也已将 Sentry 设置为在存储之前，从报告的其余部分删除用户名。"
+msgid "The text of an error can name a folder on your PC. If it is inside your user folder, the game takes your user name out before it sends the report. A report holds no snapshot of the game's memory and no list of the files the game loaded."
+msgstr "错误信息的文字中可能会出现你电脑上某个文件夹的名称。如果该文件夹位于你的用户文件夹内，游戏会在发送报告前去掉你的用户名。报告中不包含游戏内存快照，也不包含游戏加载过的文件列表。"
 
 #. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
 #. Web text that wraps: max 350 characters.
@@ -1064,6 +1064,20 @@ msgstr "Steam"
 msgctxt "privacy/p"
 msgid "On Steam the game starts Steam so the Steam overlay works and so it can keep the play statistics described above and read them back. It does not read your Steam profile or friends. What Steam collects is covered by <a>Valve's Privacy Policy</a>."
 msgstr "在 Steam 上，游戏会启动 Steam，这样 Steam 界面叠加层才能使用，游戏也才能保存上述游戏统计并读取回来。游戏不会读取你的 Steam 个人资料或好友。Steam 收集的内容，请见 <a>Valve 隐私政策</a>。"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 390 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "The game, the demo included, also reads which language you picked for it in Steam. It uses that language unless you pick another one in the game's Settings."
+msgstr "游戏（包括试玩版）还会读取你在 Steam 中为它选择的语言。除非你在游戏的设置中另选语言，否则游戏会使用该语言。"
+
+#. On the Doodle Wizards privacy policy: a paragraph. Element: html > body > main > p.
+#. Web text that wraps: max 765 characters.
+#: ripplebitgames.com/DoodleWizards/privacy/<lang>/
+msgctxt "privacy/p"
+msgid "The full game also unlocks Steam achievements. When you finish a Homework goal, the game tells Steam, and it asks Steam which achievements you already have. The demo does not do this. Steam keeps your achievements with your Steam account and can show them to other people, depending on your Steam settings."
+msgstr "完整版游戏还可以解锁 Steam 成就。当你完成一项作业时，游戏会告知 Steam，游戏也会向 Steam 查询你已经拥有哪些成就。试玩版不会这样做。Steam 会将你的成就与你的 Steam 帐户一起保存，并可能根据你的 Steam 设置向其他人展示这些成就。"
 
 #. On the Doodle Wizards privacy policy: a section heading. Element: html > body > main > h2.
 #. Web text that wraps: max 30 characters.

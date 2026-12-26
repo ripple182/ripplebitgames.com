@@ -16,7 +16,7 @@ GitHub Pages serves `docs/` at https://ripplebitgames.com. It is plain HTML and 
 - `docs/index.html`: studio home.
 - `docs/<lang>/index.html`: the studio home in the 12 other languages (`de`, `zh_CN`, ...), the same folder names as under `DoodleWizards/`.
 - `docs/DoodleWizards/index.html`: game page.
-- `docs/DoodleWizards/privacy/index.html`: the game's privacy policy, the URL the Google Play and App Store listings give. English only until lingo is set up here. Every claim in it must match the game's code: re-check it when the game adds anything that sends or collects data.
+- `docs/DoodleWizards/privacy/index.html`: the game's privacy policy, the URL the Google Play and App Store listings give. Every claim in it must match the game's code: re-check it when the game adds anything that sends or collects data.
 - `docs/404.html`: lowercase redirect and not-found page. One file for every language: its script picks the text from the path, then from the browser's language.
 - `docs/assets/`: `site.css` and images.
 - `docs/CNAME` and `docs/.nojekyll`. Don't delete these.
