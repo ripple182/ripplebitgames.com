@@ -55,7 +55,7 @@ The Steam wishlist button links to app 5816900 with `utm_source=website` and `ut
 
 ## Translation
 
-Translated text goes through `lingo` (its MCP server, in `.mcp.json`, or `lingo <command> --game . --json`), following the shared `/lingo:translate` skill: its order, money rules and exit codes apply here. Never write a translation by hand or ask a model for one directly. A paid step (the `gemini` review) stops at a quote: show it and stop; only the user runs `lingo approve`.
+Translated text goes through the `lingo` command (`lingo <command> --game . --json`), following the shared `/lingo:translate` skill: its order, money rules and exit codes apply here. Never write a translation by hand or ask a model for one directly. A paid step (the `gemini` review) stops at a quote: show it and stop; only the user runs `lingo approve`.
 
 The English pages are the source. The translated pages (`docs/<lang>/`, `docs/DoodleWizards/<lang>/`, `docs/DoodleWizards/press/<lang>/`, `docs/DoodleWizards/privacy/<lang>/`, 14 languages each) and the language table in `docs/404.html` are written by `tools/i18n/build.py` from the English page and `translations/<code>.po`. **Never edit a translated page by hand**: the next build overwrites it. Edit the English page, then:
 
